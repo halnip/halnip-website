@@ -1241,8 +1241,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-weight: 500;
   line-height: 1.6;
   letter-spacing: 0.05em;
-  color: var(--color-primary);
+  color: var(--color-text);
   margin-bottom: clamp(1.2rem, 2vw, 1.8rem);
+}
+.b2b-raw__desc strong {
+  color: var(--color-primary);
+  font-weight: 500;
 }
 .b2b-raw__desc {
   font-family: var(--font-sans);
