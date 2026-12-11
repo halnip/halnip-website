@@ -531,6 +531,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   top: calc(var(--nav-height) + 2rem);
 }
 .about__title-en {
+  grid-column: 1;
+  grid-row: 3;
   font-family: var(--font-display);
   font-size: clamp(0.78rem, 1.3vw, 1rem);
   font-weight: 400;
@@ -539,6 +541,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   text-transform: uppercase;
   margin-top: 1rem;
   margin-bottom: 0;
+}
+.about__inner .about__body {
+  grid-column: 2;
+  grid-row: 2 / span 2;
 }
 
 .about__body { display: flex; flex-direction: column; gap: 1.8rem; }
@@ -1866,6 +1872,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   }
   .about__title { position: static; font-size: clamp(1.6rem, 5vw, 2.4rem); }
   .about__label { grid-column: 1; }
+  .about__title-en, .about__inner .about__body { grid-column: 1; grid-row: auto; }
 
   .journal__grid { grid-template-columns: 1fr 1fr; }
 }
