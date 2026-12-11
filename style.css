@@ -778,7 +778,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-size: clamp(0.85rem, 1.2vw, 0.95rem);
   line-height: 1.9;
   color: var(--color-text-muted);
-  max-width: 42em;
+  max-width: 44em;
+}
+.consulting__desc strong {
+  color: var(--color-primary);
+  font-weight: 500;
 }
 
 .consulting__viewer {
