@@ -530,6 +530,16 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   position: sticky;
   top: calc(var(--nav-height) + 2rem);
 }
+.about__title-en {
+  font-family: var(--font-display);
+  font-size: clamp(0.78rem, 1.3vw, 1rem);
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  margin-top: 1rem;
+  margin-bottom: 0;
+}
 
 .about__body { display: flex; flex-direction: column; gap: 1.8rem; }
 
