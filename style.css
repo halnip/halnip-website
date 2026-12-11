@@ -898,6 +898,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   position: relative;
   overflow: hidden;
   transition: background 0.25s;
+  display: flex;
+  flex-direction: column;
 }
 .consulting__menu-card:hover { background: var(--color-bg-section); }
 .consulting__menu-num {
@@ -926,6 +928,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   color: var(--color-primary);
   line-height: 1.4;
   margin-bottom: 0.9rem;
+  min-height: 2.8em; /* 2行分 → 3カードで divider 位置を揃える */
 }
 .consulting__menu-divider {
   width: 24px;

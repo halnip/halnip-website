@@ -35,7 +35,7 @@ function processForm(p) {
 
   if (sheet.getLastRow() === 0) {
     sheet.appendRow(['受信日時', 'お名前', '会社名', 'メールアドレス', 'お問い合わせ種別', '内容']);
-    sheet.getRange(1, 1, 1, 6).setFontWeight('bold').setBackground('#1a3e2a').setFontColor('#ffffff');
+    sheet.getRange(1, 1, 1, 6).setFontWeight('bold').setBackground('#1a3e29').setFontColor('#ffffff');
     sheet.setFrozenRows(1);
   }
 
