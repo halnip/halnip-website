@@ -405,6 +405,39 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   padding: 0 0.3em;
   overflow-wrap: normal;
 }
+
+/* Unlock Japan's Potential — 3単語のマスクreveal */
+.hero__ujp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.05em;
+  margin-bottom: clamp(1.4rem, 2.5vw, 2rem);
+  pointer-events: none;
+}
+.hero__ujp-line {
+  display: block;
+  overflow: hidden;
+  line-height: 1.1;
+  padding: 0 0.1em;
+}
+.hero__ujp-word {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(2.6rem, 8vw, 6.5rem);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--color-white);
+  line-height: 1.15;
+  transform: translateY(110%);
+  opacity: 0;
+  animation: ujpReveal 1.15s cubic-bezier(0.19, 1, 0.22, 1) var(--d, 0s) forwards;
+  text-shadow: 0 2px 24px rgba(0,0,0,0.25);
+}
+@keyframes ujpReveal {
+  from { transform: translateY(110%); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
 .hero__tagline {
   font-family: var(--font-hero);
   font-size: clamp(0.6rem, 1.5vw, 0.85rem);

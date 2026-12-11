@@ -63,38 +63,14 @@
     </div>
 
     <div class="hero__content">
-      <!-- Phase 1 & 2: HALAL × NIPPON → HAL / NIP -->
-      <div class="hero__title-wrap" id="heroTitleWrap">
-        <div class="hero__word" id="wordHalal">
-          <span class="hero__letter keep-letter" style="--i:0">H</span>
-          <span class="hero__letter keep-letter" style="--i:1">A</span>
-          <span class="hero__letter keep-letter" style="--i:2">L</span>
-          <span class="hero__letter fade-out-letter" style="--i:3">A</span>
-          <span class="hero__letter fade-out-letter" style="--i:4">L</span>
-        </div>
-        <div class="hero__cross" id="heroCross">
-          <span class="hero__letter" style="--i:5">×</span>
-        </div>
-        <div class="hero__word" id="wordNippon">
-          <span class="hero__letter keep-letter" style="--i:6">N</span>
-          <span class="hero__letter keep-letter" style="--i:7">I</span>
-          <span class="hero__letter keep-letter" style="--i:8">P</span>
-          <span class="hero__letter fade-out-letter" style="--i:9">P</span>
-          <span class="hero__letter fade-out-letter" style="--i:10">O</span>
-          <span class="hero__letter fade-out-letter" style="--i:11">N</span>
-        </div>
+      <!-- Hero Catchphrase: 3単語が下からマスクを抜けて現れる -->
+      <div class="hero__ujp" id="heroUJP">
+        <div class="hero__ujp-line"><span class="hero__ujp-word" style="--d:.25s">Unlock</span></div>
+        <div class="hero__ujp-line"><span class="hero__ujp-word" style="--d:.65s">Japan's</span></div>
+        <div class="hero__ujp-line"><span class="hero__ujp-word" style="--d:1.05s">Potential</span></div>
       </div>
 
-      <!-- Phase 3: HAL slides right + NIP slides left → meet in the middle -->
-      <div class="hero__merge-stage" id="heroMergeStage">
-        <div class="hero__merge-hal" id="mergeHal">HAL</div>
-        <div class="hero__merge-nip" id="mergeNip">NIP</div>
-      </div>
-
-      <!-- Phase 4: Final HALNIP logo + tagline + description -->
       <div class="hero__logo-final" id="heroLogoFinal">
-        <div class="hero__logo-text">HALNIP</div>
-        <div class="hero__tagline">Weaving Cultures Shaping Futures</div>
         <p class="hero__description"
           data-ja="HALNIPは、アジア圏の各国・各都市固有の文化や生業を、<br>国境を越えて届けることで存続と発展を目指すブリッジカンパニーです。"
           data-en="HALNIP is a bridge company that carries the unique cultures and crafts of<br>each country and city in Asia across borders, for their preservation and growth.">
@@ -639,62 +615,15 @@
   })();
 
   // =============================================
-  // HERO ANIMATION SEQUENCE
-  // Phase 1: HALAL × NIPPON letters appear (バババッ)
-  // Phase 2: AL / × / PON fade out → HAL · NIP remain
-  // Phase 3: HAL slides RIGHT, NIP slides LEFT → touch in center
-  // Phase 4: Merge stage fades, final HALNIP logo appears
+  // HERO INTRO — 説明文とスクロールヒントを少し遅れてフェードイン
   // =============================================
   (function() {
-    const letters        = document.querySelectorAll('.hero__letter');
-    const fadeOutLetters = document.querySelectorAll('.fade-out-letter');
-    const heroCross      = document.getElementById('heroCross');
-    const heroTitleWrap  = document.getElementById('heroTitleWrap');
-    const heroMergeStage = document.getElementById('heroMergeStage');
-    const mergeHal       = document.getElementById('mergeHal');
-    const mergeNip       = document.getElementById('mergeNip');
-    const heroLogoFinal  = document.getElementById('heroLogoFinal');
-    const heroScroll     = document.getElementById('heroScroll');
-
-    // ── Phase 1: letters fly in one by one
-    letters.forEach(letter => letter.classList.add('anim-in'));
-
-    // ── Phase 2: fade out unwanted letters + cross
+    const heroLogoFinal = document.getElementById('heroLogoFinal');
+    const heroScroll    = document.getElementById('heroScroll');
     setTimeout(() => {
-      fadeOutLetters.forEach(l => l.classList.add('fading'));
-      heroCross.classList.add('fading');
-    }, 1700);
-
-    // ── Phase 3: swap to merge stage, HAL→right / NIP→left
-    setTimeout(() => {
-      // Hide phase-1 wrap, show merge stage
-      heroTitleWrap.style.transition = 'opacity 0.25s ease';
-      heroTitleWrap.style.opacity = '0';
-
-      setTimeout(() => {
-        heroTitleWrap.style.display = 'none';
-        heroMergeStage.classList.add('visible');
-
-        // Small delay so CSS transition fires after display change
-        requestAnimationFrame(() => {
-          requestAnimationFrame(() => {
-            mergeHal.classList.add('slide-right');
-            mergeNip.classList.add('slide-left');
-          });
-        });
-      }, 250);
-    }, 2500);
-
-    // ── Phase 4: show final HALNIP + tagline
-    setTimeout(() => {
-      heroMergeStage.style.transition = 'opacity 0.35s ease';
-      heroMergeStage.style.opacity = '0';
-      setTimeout(() => {
-        heroMergeStage.style.display = 'none';
-        heroLogoFinal.classList.add('visible');
-        heroScroll.classList.add('visible');
-      }, 350);
-    }, 3600);
+      if (heroLogoFinal) heroLogoFinal.classList.add('visible');
+      if (heroScroll)    heroScroll.classList.add('visible');
+    }, 1800);
   })();
 
   // =============================================
