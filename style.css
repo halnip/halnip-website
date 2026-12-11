@@ -1237,10 +1237,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .b2b-raw__title {
   font-family: var(--font-serif);
-  font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
   font-weight: 500;
-  line-height: 1.6;
-  letter-spacing: 0.05em;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
   color: var(--color-text);
   margin-bottom: clamp(1.2rem, 2vw, 1.8rem);
 }
