@@ -299,7 +299,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 180px;
+  width: 100%;
+  padding: 0 1.2rem;
 }
 
 /* ── Hero title: HALAL × NIPPON ── */
@@ -380,11 +381,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 /* ── Hero Final Logo ── */
 .hero__logo-final {
-  position: absolute;
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1.2rem;
+  margin-top: clamp(1rem, 2vw, 1.8rem);
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.9s ease;
@@ -424,11 +426,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hero__ujp-word {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: clamp(2.6rem, 8vw, 6.5rem);
+  font-size: clamp(2rem, 6vw, 4.8rem);
   font-weight: 500;
   letter-spacing: 0.04em;
   color: var(--color-white);
-  line-height: 1.15;
+  line-height: 1.1;
   transform: translateY(110%);
   opacity: 0;
   animation: ujpReveal 1.15s cubic-bezier(0.19, 1, 0.22, 1) var(--d, 0s) forwards;
