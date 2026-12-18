@@ -105,18 +105,21 @@ a{color:inherit}
 .stat b{display:block;font:700 clamp(40px,5vw,60px)/1 "Space Grotesk",Arial,sans-serif;color:var(--dark);margin-bottom:10px}
 .stat p{color:var(--body)}
 .src{font-size:13px;color:#6B7A70;margin-top:28px}
+.insight{margin-top:20px;padding:18px 22px;border-left:4px solid var(--gold);background:#FBF7EE;color:var(--ink);max-width:860px}
+.insight b{color:var(--gold)}
 </style>
 <section class="problem band" id="problem">
 <div class="wrap">
 <p class="eyebrow">The problem</p>
-<h2>People and services cross borders freely. Goods still get stuck.</h2>
+<h2>In cross-border business, people and services move freely. Goods still get stuck.</h2>
 <p class="lead">Cities run on dangerous goods — batteries, paints, solvents, cosmetics. Yet whether they can ship depends on a few specialists, and the answer changes with who judges and where. Their know-how stays in silos, and competition law keeps forwarders from pooling it.</p>
+<p class="insight"><b>The rules are public. The judgement is not — until now.</b> After the 2009 air-cargo cartel case, rival forwarders keep their know-how apart. LogiLogi turns the small, expert judgement calls that live in a few people's heads into one shared answer.</p>
 <div class="grid3 stats">
 <div class="stat"><b>+25%</b><p>lithium batteries shipped by air, in one year</p></div>
 <div class="stat"><b>80%+</b><p>of dangerous-goods incidents come from goods declared wrongly or not at all</p></div>
 <div class="stat"><b>Every</b><p>forwarder we asked about one box of essential oil gave a different answer</p></div>
 </div>
-<p class="src">Sources: IATA (Oct 2025; Cargo Tracker, Jul 2026); our own export experience (2026).</p>
+<p class="src">Sources: IATA (27 Oct 2025; white paper, Sep 2026 — incidents in H1 2025); our own export experience (2026); Japan Fair Trade Commission (18 Mar 2009).</p>
 </div>
 </section>
 
@@ -135,34 +138,47 @@ a{color:inherit}
 <p class="eyebrow">How it works</p>
 <h2>One neutral, explained answer — before anyone quotes or books</h2>
 <div class="grid3 steps">
-<div class="step"><p class="n">1 · Reads</p><h3>The safety data sheet</h3><p>LogiLogi reads a product’s SDS and details, in any format, and flags what is missing.</p></div>
+<div class="step"><p class="n">1 · Reads</p><h3>The safety data sheet</h3><p>LogiLogi reads a product's SDS and details, in any format. It flags missing or conflicting data, which goes back to the supplier to fix.</p></div>
 <div class="step"><p class="n">2 · Explains</p><h3>Whether — and how — it can ship</h3><p>Classification, packing and documents needed, with the rule behind every answer.</p></div>
 <div class="step"><p class="n">3 · Hands over</p><h3>A ready-to-check job</h3><p>Trained people at the forwarder or carrier review it and make the final call.</p></div>
 </div>
 <div class="principles">
-<span class="pill"><b>Neutral</b> — we never touch rates, capacity or customer data</span>
+<span class="pill"><b>Neutral</b> — a shared layer, not a rival. Capabilities only, never prices.</span>
 <span class="pill"><b>Human in the loop</b> — AI reads and checks; people decide</span>
 <span class="pill"><b>International rules</b> — one engine, every border</span>
+<span class="pill"><b>Partners with everyone</b> — we feed cleaner jobs into IATA tools, enterprise DG software and forwarders' own systems</span>
 </div>
 </div>
 </section>
 
 <style>
 .sectors{background:var(--light)}
-.sector{border:1.5px solid #D5DED7;border-radius:16px;padding:28px;background:#FBFBF8}
-.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--dark);border:1.5px solid var(--dark);border-radius:999px;padding:4px 12px;margin-bottom:16px}
+.sector{border:1.5px solid #D5DED7;border-radius:16px;padding:28px;background:#FBFBF8;display:flex;flex-direction:column}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--dark);border:1.5px solid var(--dark);border-radius:999px;padding:4px 12px;margin-bottom:16px;align-self:flex-start}
 .sector p{color:var(--body);margin:0}
+.sector .size{margin-top:auto;padding-top:16px;color:var(--ink);font-size:14px}
+.sector .size b{color:var(--dark);font-weight:700}
+.li-band{margin-top:24px;background:#1F2F27;color:var(--light);border-radius:16px;padding:22px 26px;display:flex;align-items:center;gap:18px}
+.li-band svg{flex:0 0 auto;width:40px;height:40px}
+.li-band p{margin:0;color:var(--soft)}
+.li-band b{color:var(--gold)}
+@media(max-width:560px){.li-band{flex-direction:column;align-items:flex-start}}
 </style>
 <section class="sectors band" id="sectors">
 <div class="wrap">
 <p class="eyebrow">Where we start</p>
-<h2>Industries where dangerous goods run through the whole supply chain</h2>
+<h2>Start where we ship. Climb to construction.</h2>
 <p class="lead">We start with forwarder sales desks and the many small and mid-size firms they serve, on Japan–ASEAN routes.</p>
 <div class="grid3" style="margin-top:36px">
-<div class="sector"><span class="tag">Start here</span><h3>Cosmetics &amp; fragrance</h3><p>Essential oils, alcohol and aerosols, with halal demand across ASEAN.</p></div>
-<div class="sector"><span class="tag">Malaysia’s edge</span><h3>Natural ingredients &amp; oleochemicals</h3><p>Essential oils, aroma materials and palm-based chemicals from many small producers.</p></div>
-<div class="sector"><span class="tag">Go deep</span><h3>Construction materials</h3><p>Paints, adhesives, sealants, solvents and tool batteries, with safety data needed from import to site to disposal.</p></div>
+<div class="sector"><span class="tag">1 · START HERE</span><h3>Cosmetics &amp; fragrance</h3><p>Essential oils, alcohol and aerosols, with halal demand across ASEAN.</p><p class="size">Beauty &amp; personal care: <b>US$647B</b></p></div>
+<div class="sector"><span class="tag">2 · GO UPSTREAM</span><h3>Natural ingredients &amp; oleochemicals</h3><p>Essential oils, aroma materials and palm-based chemicals from many small producers.</p><p class="size">Oleochemicals: <b>US$28B</b></p></div>
+<div class="sector"><span class="tag">3 · THE BIG MOUNTAIN</span><h3>Construction materials</h3><p>Paints, adhesives, sealants, solvents and tool batteries, with safety data needed from import to site to disposal.</p><p class="size">Construction materials: <b>US$1.5T</b></p></div>
 </div>
+<div class="li-band">
+<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="10" width="24" height="22" rx="3" fill="none" stroke="#B4945E" stroke-width="2.5"/><rect x="14" y="6" width="8" height="4" fill="#B4945E"/><path d="M14 22 l4 -6 v4 h4 l-4 6 v-4 z" fill="#B4945E"/></svg>
+<p><b>Lithium batteries (Class 9) — across every sector.</b> The fastest-growing dangerous good: +25% by air in one year.</p>
+</div>
+<p class="src">Sources: Euromonitor (beauty &amp; personal care, 2026); Mordor Intelligence (oleochemicals 2025; construction materials 2025); IATA (27 Oct 2025). Whole-industry sizes, not only the dangerous-goods share.</p>
 </div>
 </section>
 
@@ -185,6 +201,7 @@ a{color:inherit}
 <p>For more than ten years Hiroki has orchestrated experts in public-private infrastructure — managing large railway-station developments at Nikken Sekkei, and PPP/PFI, offshore-wind procurement and infrastructure business development at EY.</p>
 <p>Exporting Japanese essential oils to Southeast Asia through his company HALNIP, he hit the wall himself: every forwarder gave a different answer. It is the same multi-stakeholder problem he has solved for a decade, now in cross-border trade. He lives in Kuala Lumpur, Malaysia.</p>
 <div class="creds"><span>Certified Urban Renewal Planner (Japan)</span><span>PMP®</span></div>
+<p style="margin-top:20px"><b style="color:var(--gold)">Building the team:</b> we are recruiting a COO from forwarder dangerous-goods operations and a CTO who is an AI specialist.</p>
 </div>
 </div>
 </section>
