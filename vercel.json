@@ -1,4 +1,7 @@
 {
+  "rewrites": [
+    { "source": "/logilogi", "destination": "/logilogi/index.html" }
+  ],
   "headers": [
     {
       "source": "/journal/db.js",
