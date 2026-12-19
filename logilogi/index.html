@@ -239,7 +239,7 @@ a{color:inherit}
 (function(){
   // List agents that have talking video clips available at /logilogi/team/<name>.mp4
   // To enable, drop the mp4 in the folder and add its name here.
-  var withVideo = [];
+  var withVideo = ['sara'];
   if(!withVideo.length) return;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll('.agent[data-name], .mini[data-name]').forEach(function(el){
