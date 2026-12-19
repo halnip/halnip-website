@@ -52,7 +52,7 @@ a{color:inherit}
 <header class="nav">
 <div class="wrap">
 <a class="logo" href="#top" aria-label="LogiLogi home"><svg viewBox="0 0 140 100" aria-hidden="true"><polygon points="8,10 40,10 76,50 40,90 8,90 44,50" fill="#F7F5EF"/><polygon points="56,10 88,10 124,50 88,90 56,90 92,50" fill="#1F9D6B"/></svg><span>logilogi</span></a>
-<nav aria-label="Sections"><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#sectors">Sectors</a><a href="#founder">Founder</a></nav>
+<nav aria-label="Sections"><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#ai-team">AI team</a><a href="#sectors">Sectors</a><a href="#founder">Founder</a></nav>
 <a class="btn" href="#contact">Contact</a>
 </div>
 </header>
@@ -152,6 +152,26 @@ a{color:inherit}
 </section>
 
 <style>
+.aiteam{background:var(--light)}
+.aiteam .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin-top:40px}
+.agent{display:flex;flex-direction:column;align-items:center;text-align:center}
+.agent .frame{width:200px;height:200px;border-radius:50%;overflow:hidden;background:#E6ECE4;box-shadow:0 0 0 3px #E6ECE4;position:relative;display:block}
+.agent .frame img,.agent .frame video{width:100%;height:100%;object-fit:cover;display:block;border-radius:50%}
+.agent h3{font-size:19px;margin:18px 0 4px;color:var(--ink)}
+.agent .role{font:600 14px/1.3 Inter,Arial,sans-serif;color:var(--gold);margin:0 0 8px;letter-spacing:.02em}
+.agent .line{color:var(--body);font-size:14.5px;margin:0;max-width:220px}
+.agent .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.25);border:0;color:#fff;border-radius:50%;cursor:pointer}
+.agent .play svg{width:40px;height:40px}
+.coming{margin-top:56px;padding-top:28px;border-top:1px solid #E6ECE4}
+.coming .label{font:600 13px/1 Inter,Arial,sans-serif;color:var(--body);letter-spacing:.08em;margin:0 0 20px}
+.coming .row{display:flex;flex-wrap:wrap;gap:24px 36px}
+.coming .mini{display:flex;align-items:center;gap:12px}
+.coming .mini .frame{width:64px;height:64px;flex:0 0 auto}
+.coming .mini h4{font:600 15px/1.2 Inter,Arial,sans-serif;margin:0;color:var(--ink)}
+.coming .mini p{margin:2px 0 0;font-size:13px;color:var(--body)}
+.disclaimer{margin-top:40px;font-size:13px;color:#6B7A70}
+@media(max-width:1024px){.aiteam .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}.agent{flex-direction:row;align-items:center;gap:20px;text-align:left}.agent .frame{width:140px;height:140px;flex:0 0 auto}.agent .line{max-width:none}}
+@media(max-width:560px){.aiteam .grid{grid-template-columns:1fr}}
 .sectors{background:var(--light)}
 .sector{border:1.5px solid #D5DED7;border-radius:16px;padding:28px;background:#FBFBF8;display:flex;flex-direction:column}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--dark);border:1.5px solid var(--dark);border-radius:999px;padding:4px 12px;margin-bottom:16px;align-self:flex-start}
@@ -164,6 +184,94 @@ a{color:inherit}
 .li-band b{color:var(--gold)}
 @media(max-width:560px){.li-band{flex-direction:column;align-items:flex-start}}
 </style>
+<section class="aiteam band" id="ai-team">
+<div class="wrap">
+<p class="eyebrow">THE AI TEAM</p>
+<h2>A professional AI team works every shipment</h2>
+<p class="lead">The specialists big forwarders keep in-house, now on every company's desk.</p>
+<div class="grid">
+  <div class="agent" data-name="sara">
+    <div class="frame"><picture><source srcset="/logilogi/team/sara.webp" type="image/webp"><img src="/logilogi/team/sara.jpg" alt="AI-generated portrait of Sara, the SDS Checker agent" width="480" height="480" loading="lazy"></picture></div>
+    <h3>Sara</h3><p class="role">SDS Checker</p>
+    <p class="line">Reads any SDS and flags gaps for the supplier to fix</p>
+  </div>
+  <div class="agent" data-name="haru">
+    <div class="frame"><picture><source srcset="/logilogi/team/haru.webp" type="image/webp"><img src="/logilogi/team/haru.jpg" alt="AI-generated portrait of Haru, the DG Specialist agent" width="480" height="480" loading="lazy"></picture></div>
+    <h3>Haru</h3><p class="role">DG Specialist</p>
+    <p class="line">Explains the rule table's classification, with sources</p>
+  </div>
+  <div class="agent" data-name="wei">
+    <div class="frame"><picture><source srcset="/logilogi/team/wei.webp" type="image/webp"><img src="/logilogi/team/wei.jpg" alt="AI-generated portrait of Wei, the Booking Coordinator agent" width="480" height="480" loading="lazy"></picture></div>
+    <h3>Wei</h3><p class="role">Booking Coordinator</p>
+    <p class="line">Checks air, courier and sea acceptance and terms</p>
+  </div>
+  <div class="agent" data-name="priya">
+    <div class="frame"><picture><source srcset="/logilogi/team/priya.webp" type="image/webp"><img src="/logilogi/team/priya.jpg" alt="AI-generated portrait of Priya, the Documentation Officer agent" width="480" height="480" loading="lazy"></picture></div>
+    <h3>Priya</h3><p class="role">Documentation Officer</p>
+    <p class="line">Drafts the declaration, marks and a review checklist</p>
+  </div>
+  <div class="agent" data-name="aina">
+    <div class="frame"><picture><source srcset="/logilogi/team/aina.webp" type="image/webp"><img src="/logilogi/team/aina.jpg" alt="AI-generated portrait of Aina, the Customer Service agent" width="480" height="480" loading="lazy"></picture></div>
+    <h3>Aina</h3><p class="role">Customer Service</p>
+    <p class="line">Answers shippers in Japanese, English and Malay</p>
+  </div>
+</div>
+<div class="coming">
+  <p class="label">JOINING AS WE GROW</p>
+  <div class="row">
+    <div class="mini" data-name="ken">
+      <div class="frame"><picture><source srcset="/logilogi/team/ken.webp" type="image/webp"><img src="/logilogi/team/ken.jpg" alt="AI-generated portrait of Ken, the Logistics Coordinator agent" width="480" height="480" loading="lazy"></picture></div>
+      <div><h4>Ken</h4><p>Logistics Coordinator</p></div>
+    </div>
+    <div class="mini" data-name="hana">
+      <div class="frame"><picture><source srcset="/logilogi/team/hana.webp" type="image/webp"><img src="/logilogi/team/hana.jpg" alt="AI-generated portrait of Hana, the Compliance Officer agent" width="480" height="480" loading="lazy"></picture></div>
+      <div><h4>Hana</h4><p>Compliance Officer</p></div>
+    </div>
+    <div class="mini" data-name="rizal">
+      <div class="frame"><picture><source srcset="/logilogi/team/rizal.webp" type="image/webp"><img src="/logilogi/team/rizal.jpg" alt="AI-generated portrait of Rizal, the Regulatory Affairs agent" width="480" height="480" loading="lazy"></picture></div>
+      <div><h4>Rizal</h4><p>Regulatory Affairs</p></div>
+    </div>
+  </div>
+</div>
+<p class="disclaimer">AI agents shown with AI-generated portraits. Every agent hands its work to a trained person. Rules classify, not AI.</p>
+</div>
+<script>
+(function(){
+  // List agents that have talking video clips available at /logilogi/team/<name>.mp4
+  // To enable, drop the mp4 in the folder and add its name here.
+  var withVideo = [];
+  if(!withVideo.length) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.agent[data-name], .mini[data-name]').forEach(function(el){
+    var name = el.dataset.name;
+    if(withVideo.indexOf(name) === -1) return;
+    var frame = el.querySelector('.frame');
+    var poster = frame.querySelector('img');
+    var posterSrc = poster ? poster.src : '';
+    if(reduce){
+      var btn = document.createElement('button');
+      btn.className = 'play';
+      btn.setAttribute('aria-label','Play clip of ' + name);
+      btn.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+      frame.appendChild(btn);
+      btn.addEventListener('click', function(){ swap(frame, name, posterSrc, false); btn.remove(); });
+    } else {
+      swap(frame, name, posterSrc, true);
+    }
+  });
+  function swap(frame, name, posterSrc, auto){
+    var v = document.createElement('video');
+    v.src = '/logilogi/team/' + name + '.mp4';
+    v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'metadata';
+    if(posterSrc) v.poster = posterSrc;
+    if(auto) v.autoplay = true;
+    frame.innerHTML = '';
+    frame.appendChild(v);
+  }
+})();
+</script>
+</section>
+
 <section class="sectors band" id="sectors">
 <div class="wrap">
 <p class="eyebrow">Where we start</p>
