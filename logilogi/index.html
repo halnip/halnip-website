@@ -156,7 +156,8 @@ a{color:inherit}
 .aiteam .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin-top:40px}
 .agent{display:flex;flex-direction:column;align-items:center;text-align:center}
 .agent .frame{width:200px;height:200px;border-radius:50%;overflow:hidden;background:#E6ECE4;box-shadow:0 0 0 3px #E6ECE4;position:relative;display:block}
-.agent .frame img,.agent .frame video{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;border-radius:50%}
+.agent .frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;border-radius:50%}
+.agent .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;border-radius:50%;z-index:2;background:#000}
 .agent h3{font-size:19px;margin:18px 0 4px;color:var(--ink)}
 .agent .role{font:600 14px/1.3 Inter,Arial,sans-serif;color:var(--gold);margin:0 0 8px;letter-spacing:.02em}
 .agent .line{color:var(--body);font-size:14.5px;margin:0;max-width:220px}
