@@ -7,6 +7,7 @@
   <title>HALNIP Inc.｜Weaving Cultures, Shaping Futures</title>
   <meta name="description" content="HALNIPは、ムスリム市場と日本の文化・技術を繋ぎ、文化の継承と新市場創造を両立するブリッジカンパニーです。" />
   <link rel="stylesheet" href="style.css?v=202610231544" />
+  <style>.services__grid--2{grid-template-columns:repeat(2,1fr)}@media (max-width:900px){.services__grid--2{grid-template-columns:1fr}}</style>
   <!-- Google Fonts: Shippori Mincho (明朝) + Cormorant Garamond (display) + Noto Sans JP (sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -32,14 +33,8 @@
     <ul class="nav__links" id="navLinks">
       <li><a href="#home" data-en="HOME" data-ja="HOME">HOME</a></li>
       <li><a href="#about" data-en="ABOUT" data-ja="ABOUT">ABOUT</a></li>
-      <li class="nav__item--has-sub">
-        <a href="#services" data-en="SERVICES" data-ja="SERVICES">SERVICES</a>
-        <ul class="nav__sub">
-          <li><a href="#trading" data-en="TRADING" data-ja="TRADING">TRADING</a></li>
-          <li><a href="#consulting">CONSULTING</a></li>
-          <li><a href="#brand" data-en="BRAND" data-ja="BRAND">BRAND</a></li>
-        </ul>
-      </li>
+      <li><a href="export-partner.html" data-en="EXPORT PARTNER" data-ja="海外展開パートナー">海外展開パートナー</a></li>
+        <li><a href="#brand" data-en="BRAND" data-ja="BRAND">BRAND</a></li>
       <li><a href="#journal">RELEASE &amp; JOURNAL</a></li>
       <li><a href="#contact" data-en="CONTACT" data-ja="CONTACT">CONTACT</a></li>
       <li><a href="recruit.html" data-en="RECRUIT" data-ja="RECRUIT">RECRUIT</a></li>
@@ -80,6 +75,7 @@
           data-en="HALNIP is a bridge company that focuses on Japan's unique raw materials,<br>carrying them across borders to sustain and grow their presence in overseas markets.">
           HALNIPは、日本固有の原料に着目し、それを国境を越えて届けることで<br>海外マーケットでの存続と発展を目指すブリッジカンパニーです。
         </p>
+          <a href="export-partner.html" class="btn btn--filled" style="margin-top: 1.6em; display: inline-block" data-ja="海外展開パートナーについて見る →" data-en="About our Export Partner program →">海外展開パートナーについて見る →</a>
       </div>
     </div>
 
@@ -113,9 +109,6 @@
         <p class="about__text" data-ja="日本では少子高齢化と市場縮小により、伝統的な技術や文化が担い手を失い、消滅の危機に直面しています。国内需要だけでは支えきれないこれらの価値ある資源を、成長性の高い東南アジア市場へ届けることが、新たな可能性の扉を開くと考えています。" data-en="In Japan, traditional crafts and culture face extinction as an aging population and shrinking market leave them without successors. We believe that delivering these invaluable resources—which domestic demand alone can no longer sustain—to the rapidly growing Southeast Asian market opens a door to new possibilities.">
           日本では少子高齢化と市場縮小により、伝統的な技術や文化が担い手を失い、消滅の危機に直面しています。国内需要だけでは支えきれないこれらの価値ある資源を、成長性の高い東南アジア市場へ届けることが、新たな可能性の扉を開くと考えています。
         </p>
-        <p class="about__text" data-ja="HALNIPは、そうした環境にある企業や消費者の皆様に、より豊かな価値を提供するため、「文化の継承」と「新市場創造」を両立します。さらに、海外で評価されたベストプラクティスを日本に還流することで、新たな共感と理解を生み、多文化・多宗教共生社会の実現にも貢献していきます。" data-en="To deliver richer value to the companies and consumers navigating this environment, HALNIP achieves both the preservation of cultural heritage and the creation of new markets. By bringing best practices recognized overseas back to Japan, we foster new empathy and understanding, contributing to the realization of a multicultural, multi-religious coexisting society.">
-          HALNIPは、そうした環境にある企業や消費者の皆様に、より豊かな価値を提供するため、「文化の継承」と「新市場創造」を両立します。さらに、海外で評価されたベストプラクティスを日本に還流することで、新たな共感と理解を生み、多文化・多宗教共生社会の実現にも貢献していきます。
-        </p>
         <a href="company.html" class="btn btn--outline" data-en="Company Overview →" data-ja="会社概要へ →">会社概要へ →</a>
         <a href="ceo.html" class="btn btn--outline" data-en="CEO Profile →" data-ja="代表プロフィール →">代表プロフィール →</a>
       </div>
@@ -130,40 +123,21 @@
         <p class="section-label services__label">OUR SERVICES</p>
       </div>
 
-      <div class="services__grid">
-        <!-- 01 TRADING -->
-        <a href="#trading" class="services__item services__item--01">
+      <div class="services__grid services__grid--2">
+        <!-- 01 EXPORT PARTNER -->
+        <a href="export-partner.html" class="services__item services__item--01">
           <div class="services__item-bg"></div>
           <div class="services__item-inner">
             <span class="services__num">01</span>
-            <p class="services__en">Trading</p>
+            <p class="services__en">Export Partner</p>
             <h3 class="services__title"
-              data-ja="トレーディング事業"
-              data-en="Trading">トレーディング事業</h3>
+              data-ja="海外展開パートナー"
+              data-en="Export Partner">海外展開パートナー</h3>
             <div class="services__divider"></div>
             <p class="services__desc"
-              data-ja="ハラル市場を含むASEAN市場の専門商社。化粧品・フレグランス原料など、原料販売に特化し、日本の優れた素材をASEAN地域へ。"
-              data-en="A specialized trading house for ASEAN markets including the Halal market. Focused on raw material supply — cosmetics ingredients, fragrance materials — bringing Japan's finest materials to the ASEAN region.">
-              ハラル市場を含むASEAN市場の専門商社。化粧品・フレグランス原料など、原料販売に特化し、日本の優れた素材をASEAN地域へ。
-            </p>
-            <span class="services__arrow" data-ja="詳しく見る" data-en="Learn more">詳しく見る <em>→</em></span>
-          </div>
-        </a>
-
-        <!-- 02 CROSS-BORDER EXPANSION CONSULTING -->
-        <a href="#consulting" class="services__item services__item--02">
-          <div class="services__item-bg"></div>
-          <div class="services__item-inner">
-            <span class="services__num">02</span>
-            <p class="services__en">Cross-Border Expansion Consulting</p>
-            <h3 class="services__title"
-              data-ja="クロスボーダー進出コンサルティング事業"
-              data-en="Cross-Border Expansion Consulting">クロスボーダー進出コンサルティング事業</h3>
-            <div class="services__divider"></div>
-            <p class="services__desc"
-              data-ja="海外市場調査、販路開拓、バイヤー選定、サプライチェーン構築までを含め、ローカルマーケットにフィットすることを目指した海外進出支援サービスを提供します。"
-              data-en="End-to-end overseas expansion support — market research, channel development, buyer selection, and supply-chain building — all tuned to fit local markets.">
-              海外市場調査、販路開拓、バイヤー選定、サプライチェーン構築までを含め、ローカルマーケットにフィットすることを目指した海外進出支援サービスを提供します。
+              data-ja="日本の原料を、マレーシアをはじめとするASEANの買い手へ。原料を自ら仕入れて現地に販売する商社として、市場調査から商談、輸出・物流まで一緒に進めます。"
+              data-en="Bringing Japanese raw materials to buyers in Malaysia and across ASEAN. As a trading company that buys and sells the materials itself, we work with you from market research and negotiation to export and logistics.">
+              日本の原料を、マレーシアをはじめとするASEANの買い手へ。原料を自ら仕入れて現地に販売する商社として、市場調査から商談、輸出・物流まで一緒に進めます。
             </p>
             <span class="services__arrow" data-ja="詳しく見る" data-en="Learn more">詳しく見る <em>→</em></span>
           </div>
@@ -173,7 +147,7 @@
         <a href="#brand" class="services__item services__item--03">
           <div class="services__item-bg"></div>
           <div class="services__item-inner">
-            <span class="services__num">03</span>
+            <span class="services__num">02</span>
             <p class="services__en">Brand Development</p>
             <h3 class="services__title"
               data-ja="ブランド事業"
@@ -188,131 +162,6 @@
           </div>
         </a>
       </div>
-    </div>
-  </section>
-
-  <!-- ========== TRADING ========== -->
-  <section class="b2b-raw" id="trading">
-    <div class="b2b-raw__inner container">
-      <div class="b2b-raw__label section-label">TRADING</div>
-      <h2 class="b2b-raw__title"
-        data-ja="非食品分野における、ハラル市場の専門商社。"
-        data-en="A Trading House Specialized in the Non-Food Halal Market.">
-        非食品分野における、ハラル市場の専門商社。
-      </h2>
-      <p class="b2b-raw__desc"
-        data-ja="HALNIP Inc.のトレーディング事業は、現地ニーズを明確にとらえた<strong>&quot;売れる商品&quot;の原料</strong>をピックアップし、日本とASEAN・中東を橋渡しする原料商社です。<br><br>取扱商材は、化粧品原料・フレグランス原料・ライフスタイル製品向け原料を中心とした<strong>非食品分野のハラル対応商材</strong>。少量ロットから大規模供給まで、現地のフェーズに応じて機動的に対応します。<br><br>日本メーカーにとっての新しい販路として、現地バイヤーにとっての信頼できる調達先として――<strong>売り手と買い手の両サイドを、一気通貫で担うのが商社HALNIPの役割</strong>です。"
-        data-en="HALNIP Inc.'s trading business is a raw-material trading house that picks up <strong>the raw materials behind products that truly sell</strong> in each local market, bridging Japan with ASEAN and the Middle East.<br><br>Our portfolio centers on <strong>non-food Halal-compliant raw materials</strong> — cosmetics ingredients, fragrance materials, and lifestyle-product inputs. From small lots to large-scale supply, we respond flexibly to each stage of local market entry.<br><br>A new sales channel for Japanese manufacturers, a reliable sourcing partner for local buyers — <strong>HALNIP's role as a trading house is to bridge both sides end-to-end</strong>.">
-        HALNIP Inc.のトレーディング事業は、現地ニーズを明確にとらえた<strong>"売れる商品"の原料</strong>をピックアップし、日本とASEAN・中東を橋渡しする原料商社です。<br><br>
-        取扱商材は、化粧品原料・フレグランス原料・ライフスタイル製品向け原料を中心とした<strong>非食品分野のハラル対応商材</strong>。少量ロットから大規模供給まで、現地のフェーズに応じて機動的に対応します。<br><br>
-        日本メーカーにとっての新しい販路として、現地バイヤーにとっての信頼できる調達先として――<strong>売り手と買い手の両サイドを、一気通貫で担うのが商社HALNIPの役割</strong>です。
-      </p>
-
-      <div class="b2b-raw__features">
-        <div class="b2b-raw__feature">
-          <span class="b2b-raw__feature-num">01</span>
-          <h3 class="b2b-raw__feature-title"
-            data-ja="ハラル市場特化"
-            data-en="Halal-Market Focused">ハラル市場特化</h3>
-          <p class="b2b-raw__feature-text"
-            data-ja="マレーシア・インドネシア・中東を中心に、ハラール認証対応の調達・販売ネットワークを構築。市場理解と現地オペレーションに強みを持ちます。"
-            data-en="Sourcing and distribution networks across Malaysia, Indonesia, and the Middle East, fully aligned with Halal certification — backed by deep market understanding and local operations.">
-            マレーシア・インドネシア・中東を中心に、ハラール認証対応の調達・販売ネットワークを構築。市場理解と現地オペレーションに強みを持ちます。
-          </p>
-        </div>
-        <div class="b2b-raw__feature">
-          <span class="b2b-raw__feature-num">02</span>
-          <h3 class="b2b-raw__feature-title"
-            data-ja="非食品の幅広い商材"
-            data-en="Broad Non-Food Portfolio">非食品の幅広い商材</h3>
-          <p class="b2b-raw__feature-text"
-            data-ja="フレグランス原料、化粧品原料、雑貨、ライフスタイル商材、OEM製品まで、非食品領域で幅広い商材を取り扱います。"
-            data-en="Fragrance raw materials, cosmetics ingredients, lifestyle goods, and OEM products — a wide portfolio across the entire non-food category.">
-            フレグランス原料、化粧品原料、雑貨、ライフスタイル商材、OEM製品まで、非食品領域で幅広い商材を取り扱います。
-          </p>
-        </div>
-        <div class="b2b-raw__feature">
-          <span class="b2b-raw__feature-num">03</span>
-          <h3 class="b2b-raw__feature-title"
-            data-ja="一気通貫のサポート"
-            data-en="End-to-End Support">一気通貫のサポート</h3>
-          <p class="b2b-raw__feature-text"
-            data-ja="原料調達・OEM・物流・現地販売まで一気通貫で伴走。少量ロットから大規模展開まで、ブランドのフェーズに合わせて対応します。"
-            data-en="End-to-end support from sourcing and OEM to logistics and local sales. From small lots to large-scale rollout, matched to each brand's stage.">
-            原料調達・OEM・物流・現地販売まで一気通貫で伴走。少量ロットから大規模展開まで、ブランドのフェーズに合わせて対応します。
-          </p>
-        </div>
-      </div>
-
-      <div class="b2b-raw__cta">
-        <a href="#contact" class="btn btn--outline"
-          data-ja="お問い合わせ →"
-          data-en="Contact Us →">お問い合わせ →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== CONSULTING SECTION ========== -->
-  <section class="consulting" id="consulting">
-    <div class="consulting__inner container">
-      <div class="consulting__label section-label">CROSS-BORDER EXPANSION CONSULTING</div>
-      <h2 class="consulting__title" data-en="Cross-Border Expansion Consulting ｜ HALNIP Inc." data-ja="ローカルマーケットにフィットする、海外進出支援を。">
-        ローカルマーケットにフィットする、海外進出支援を。
-      </h2>
-      <p class="consulting__desc" data-en="Simply exporting finished products rarely takes root in overseas markets. That's why HALNIP Inc. focuses on &quot;raw materials&quot; as the entry point — bridging Japan's finest materials with each country's local distribution.<br><br>Our greatest strength lies in a <strong>robust network of local partners across ASEAN</strong>. Grounded in trusted relationships with local manufacturers, distributors, and retailers, we weave Japan's superior raw materials naturally into each country's culture, commerce, and preferences.<br><br>True product-market fit emerges where Japanese materials meet local life. Guided by this belief, we provide end-to-end cross-border expansion support — from market research and channel development to buyer selection and supply chain building." data-ja="完成品をそのまま輸出する商流だけでは、海外マーケットに真に根付くことは容易ではありません。だからこそHALNIP Inc.は、&quot;原料&quot;という切り口から現地のローカルな商流に接続する進出支援を強みとしています。<br><br>弊社の最大の強みは、<strong>ASEANを中心としたローカル企業との強固なネットワーク</strong>。現地のメーカー・ディストリビューター・小売との信頼関係を基盤に、日本の優れた原料を、その国の文化・流通・嗜好と自然に融合させていきます。<br><br>日本が培ってきた素材と、ローカルな暮らしが交わるところに、はじめて真のプロダクト・マーケット・フィットが生まれる――その信念のもと、海外市場調査から販路開拓、バイヤー選定、サプライチェーン構築まで、一気通貫でクロスボーダー進出を支援します。">
-        完成品をそのまま輸出する商流だけでは、海外マーケットに真に根付くことは容易ではありません。だからこそHALNIP Inc.は、"原料"という切り口から現地のローカルな商流に接続する進出支援を強みとしています。<br><br>
-        弊社の最大の強みは、<strong>ASEANを中心としたローカル企業との強固なネットワーク</strong>。現地のメーカー・ディストリビューター・小売との信頼関係を基盤に、日本の優れた原料を、その国の文化・流通・嗜好と自然に融合させていきます。<br><br>
-        日本が培ってきた素材と、ローカルな暮らしが交わるところに、はじめて真のプロダクト・マーケット・フィットが生まれる――その信念のもと、海外市場調査から販路開拓、バイヤー選定、サプライチェーン構築まで、一気通貫でクロスボーダー進出を支援します。
-      </p>
-      <div class="consulting__menu">
-        <div class="consulting__menu-card">
-          <span class="consulting__menu-num">01</span>
-          <p class="consulting__menu-en">MARKET RESEARCH &amp; LOCALIZATION</p>
-          <h3 class="consulting__menu-title" data-en="Market Research &amp; Localization" data-ja="海外市場調査・ローカライゼーション">海外市場調査・ローカライゼーション</h3>
-          <div class="consulting__menu-divider"></div>
-          <p class="consulting__menu-text" data-en="Deep local market research covering consumer behavior, competitive landscape, regulations and distribution — translated into practical localization strategies that fit each country's reality." data-ja="消費者動向・競合環境・規制・流通構造まで、現地に深く入り込んだ市場調査を実施。各国のリアリティにフィットする、実行可能なローカライゼーション戦略へと落とし込みます。">消費者動向・競合環境・規制・流通構造まで、現地に深く入り込んだ市場調査を実施。各国のリアリティにフィットする、実行可能なローカライゼーション戦略へと落とし込みます。</p>
-        </div>
-        <div class="consulting__menu-card">
-          <span class="consulting__menu-num">02</span>
-          <p class="consulting__menu-en">CHANNEL &amp; BUYER DEVELOPMENT</p>
-          <h3 class="consulting__menu-title" data-en="Channel &amp; Buyer Development" data-ja="販路開拓・バイヤー選定">販路開拓・バイヤー選定</h3>
-          <div class="consulting__menu-divider"></div>
-          <p class="consulting__menu-text" data-en="Hands-on channel development across ASEAN — identifying, vetting and connecting the right buyers, distributors and retail partners. We bridge Japanese brands with reliable local counterparts from first contact to signed deal." data-ja="ASEAN各国における販路開拓を、現地密着で支援します。最適なバイヤー・ディストリビューター・リテールパートナーの発掘から目利き、マッチング、商談・契約まで、信頼できる現地パートナーとの接続を一気通貫で担います。">ASEAN各国における販路開拓を、現地密着で支援します。最適なバイヤー・ディストリビューター・リテールパートナーの発掘から目利き、マッチング、商談・契約まで、信頼できる現地パートナーとの接続を一気通貫で担います。</p>
-        </div>
-        <div class="consulting__menu-card">
-          <span class="consulting__menu-num">03</span>
-          <p class="consulting__menu-en">SUPPLY CHAIN &amp; OPERATIONS</p>
-          <h3 class="consulting__menu-title" data-en="Supply Chain &amp; Operations" data-ja="サプライチェーン構築・現地オペレーション">サプライチェーン構築・現地オペレーション</h3>
-          <div class="consulting__menu-divider"></div>
-          <p class="consulting__menu-text" data-en="End-to-end supply-chain design and local operations setup — logistics, import procedures, Halal compliance, warehousing and after-sales. A Kuala Lumpur base anchors continuous on-the-ground execution." data-ja="物流、輸入手続き、ハラール対応、倉庫、アフターサービスまで、サプライチェーン全体の設計と現地オペレーション立ち上げを支援。クアラルンプールを拠点に、継続的な現地実行を担保します。">物流、輸入手続き、ハラール対応、倉庫、アフターサービスまで、サプライチェーン全体の設計と現地オペレーション立ち上げを支援。クアラルンプールを拠点に、継続的な現地実行を担保します。</p>
-        </div>
-      </div>
-
-      <!-- ── INSIGHTS ── 一時非表示（コンサルインサイト／ピッチデックPDF） ──
-      <div class="consulting__insights">
-        <div class="consulting__insights-header">
-          <p class="section-label">INSIGHTS</p>
-          <a href="journal/index.html" class="consulting__insights-more" data-en="View all →" data-ja="すべて見る →">すべて見る →</a>
-        </div>
-        <div class="consulting__insights-grid" id="insightsGrid"></div>
-      </div>
-
-      <div class="consulting__viewer" id="pdfViewerWrap">
-        <div class="consulting__viewer-canvas-wrap" id="pdfCanvasWrap">
-          <canvas id="pdfCanvas"></canvas>
-          <div class="consulting__viewer-loading" id="pdfLoading">読み込み中...</div>
-        </div>
-        <div class="consulting__viewer-controls">
-          <button class="consulting__viewer-btn" id="pdfPrev" aria-label="前のページ" disabled>&#8249;</button>
-          <span class="consulting__viewer-pageinfo" id="pdfPageInfo">— / —</span>
-          <button class="consulting__viewer-btn" id="pdfNext" aria-label="次のページ" disabled>&#8250;</button>
-          <button class="consulting__viewer-btn consulting__viewer-btn--fs" id="pdfFullscreen" aria-label="全画面表示">&#x26F6;</button>
-        </div>
-        <p class="consulting__pdf-link">
-          <a href="202607_%E4%BC%9A%E7%A4%BE%E7%B4%B9%E4%BB%8B%E8%B3%87%E6%96%99%20HP%E6%8E%B2%E8%BC%89%E7%94%A8.pdf" target="_blank" rel="noopener" data-en="Open Document →" data-ja="会社紹介資料を開く →">会社紹介資料を開く →</a>
-        </p>
-      </div>
-      ── 一時非表示ここまで ── -->
     </div>
   </section>
 
@@ -462,6 +311,7 @@
           <ul>
             <li><a href="#home">HOME</a></li>
             <li><a href="#about">ABOUT</a></li>
+            <li><a href="export-partner.html" data-en="EXPORT PARTNER" data-ja="海外展開パートナー">海外展開パートナー</a></li>
             <li><a href="#brand">OUR BRAND</a></li>
             <li><a href="#journal">RELEASE &amp; JOURNAL</a></li>
             <li><a href="#contact">CONTACT</a></li>
