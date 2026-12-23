@@ -38,9 +38,11 @@ html.fb-b .sec-h h2{font-size:clamp(30px,3.4vw,44px)}
 .top nav a{font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink);font-weight:400}
 .top nav a:hover{color:var(--au)}
 /* hero */
-.hero{position:relative;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);display:flex;align-items:flex-start;color:#fff;
-background:linear-gradient(180deg,rgba(12,30,20,.6) 0%,rgba(12,30,20,.44) 36%,rgba(12,30,20,.14) 56%,rgba(12,30,20,0) 66%),url(images/yoshino-hero.jpg) center 12%/cover no-repeat}
-.hero-in{width:100%;padding-top:clamp(56px,9vh,110px);padding-bottom:72px}
+.hero{position:relative;overflow:hidden;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);display:flex;align-items:flex-start;color:#fff;background:#3a5a6e}
+.hero-bg,.hero-bg img{position:absolute;inset:0;width:100%;height:100%}
+.hero-bg img{object-fit:cover;object-position:center 12%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,30,20,.6) 0%,rgba(12,30,20,.44) 36%,rgba(12,30,20,.14) 56%,rgba(12,30,20,0) 66%);pointer-events:none}
+.hero-in{position:relative;z-index:2;width:100%;padding-top:clamp(56px,9vh,110px);padding-bottom:72px}
 .hero h1{color:#fff;max-width:14em;font-size:clamp(44px,6vw,88px);margin-top:18px;text-shadow:0 2px 28px rgba(0,0,0,.35)}
 html.fb-b .hero h1{font-size:clamp(38px,5vw,72px)}
 .hero .sub{margin-top:22px;font-size:18px;color:rgba(255,255,255,.9);max-width:32em;text-shadow:0 1px 12px rgba(0,0,0,.3)}
@@ -78,8 +80,9 @@ html.fb-b .orow h3{font-size:18px;font-weight:500}
 .or-inci{font-size:13px;font-style:italic;color:var(--mute)}
 .or-sc span{display:block;font-size:13.5px;color:var(--au);margin-top:4px;letter-spacing:.02em}
 /* band */
-.band{height:clamp(220px,30vw,420px);background:url(images/oils-mist-band.jpg) center/cover no-repeat}
-.band2{height:clamp(220px,30vw,420px);background:url(images/oils-formulation.jpg) center 40%/cover no-repeat}
+.band,.band2{display:block;height:clamp(220px,30vw,420px);overflow:hidden}
+.band img,.band2 img{width:100%;height:100%;object-fit:cover;display:block}
+.band2 img{object-position:center 40%}
 /* regions */
 .rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
 .rg{padding:8px 36px 8px 0;margin-right:36px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
@@ -136,7 +139,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 @media(max-width:900px){
 .sec{padding:72px 0}
 .top nav{display:none}
-.hero{min-height:88vh;min-height:88svh;background-image:linear-gradient(180deg,rgba(12,30,20,.66) 0%,rgba(12,30,20,.5) 38%,rgba(12,30,20,.18) 60%,rgba(12,30,20,0) 72%),url(images/yoshino-hero-m.jpg);background-position:center bottom}.hero-in{padding-top:40px}
+.hero{min-height:88vh;min-height:88svh}.hero-bg img{object-position:center bottom}.hero:after{background:linear-gradient(180deg,rgba(12,30,20,.66) 0%,rgba(12,30,20,.5) 38%,rgba(12,30,20,.18) 60%,rgba(12,30,20,0) 72%)}.hero-in{padding-top:40px}
 .sec-h,.samp,.cgrid,.flow{grid-template-columns:1fr;gap:32px}
 .pts,.fgrid,.rgrid{grid-template-columns:1fr}
 .pts{gap:32px}
@@ -160,6 +163,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 </div></header>
 
 <section class="hero" aria-label="Introduction">
+<picture class="hero-bg">
+<source media="(max-width: 900px)" type="image/webp" srcset="images/yoshino-hero-m-800.webp 800w, images/yoshino-hero-m-1200.webp 1200w, images/yoshino-hero-m-1800.webp 1800w" sizes="100vw">
+<source media="(max-width: 900px)" srcset="images/yoshino-hero-m-800.jpg 800w, images/yoshino-hero-m-1200.jpg 1200w" sizes="100vw">
+<source type="image/webp" srcset="images/yoshino-hero-1600.webp 1600w, images/yoshino-hero-2400.webp 2400w, images/yoshino-hero-3200.webp 3200w" sizes="100vw">
+<img src="images/yoshino-hero-2400.jpg" srcset="images/yoshino-hero-1600.jpg 1600w, images/yoshino-hero-2400.jpg 2400w" sizes="100vw" alt="Mountains of Yoshino, Japan, with wild cherry blossom among cedar and cypress forest" fetchpriority="high" decoding="async">
+</picture>
 <div class="hero-in wrap">
 <p class="eb" style="color: #e6d3aa">Japan Essential Oil Collection · Bulk supply</p>
 <h1>The essence of Japan's nature, distilled for your formulations.</h1>
@@ -231,7 +240,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 </ul></div>
 </div></section>
 
-<div class="band" role="img" aria-label="Misty forested valleys in Japan"></div>
+<picture class="band">
+<source type="image/webp" srcset="images/yoshino-band-1600.webp 1600w, images/yoshino-band-2400.webp 2400w, images/yoshino-band-3200.webp 3200w" sizes="100vw">
+<img src="images/yoshino-band-2400.jpg" srcset="images/yoshino-band-1600.jpg 1600w, images/yoshino-band-2400.jpg 2400w" sizes="100vw" alt="Misty forested valleys in Japan" loading="lazy" decoding="async">
+</picture>
 
 <section id="regions" class="sec" style="border-top: 0"><div class="wrap">
 <div class="sec-h"><div><p class="eb">Rooted in Japan's growing regions</p><h2 style="margin-top: 16px">Every oil comes from one defined region</h2></div><p class="lead">We work directly with the producers in each region, so every lot traces back to where it was grown and distilled.</p></div>
@@ -248,7 +260,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 <p class="note">Volumes, pricing and delivery terms are discussed for each enquiry. Tell us what you are developing and we will propose what fits.</p></div>
 </div></section>
 
-<div class="band2" role="img" aria-label="A formulator working with amber bottles of essential oil"></div>
+<picture class="band2">
+<source type="image/webp" srcset="images/oils-formulation-1400.webp 1400w, images/oils-formulation-2382.webp 2382w" sizes="100vw">
+<img src="images/oils-formulation-1400.jpg" srcset="images/oils-formulation-1400.jpg 1400w, images/oils-formulation-2382.jpg 2382w" sizes="100vw" alt="A formulator working with amber bottles of essential oil" loading="lazy" decoding="async">
+</picture>
 
 <section class="sec" style="border-top: 0; padding-top: 0"><div class="wrap">
 <div class="samp"><div><p class="eb">Samples</p><h2 style="margin-top: 16px">Bring Japan's nature into your next formulation</h2></div>
