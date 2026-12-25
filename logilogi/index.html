@@ -1,344 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-en="LogiLogi | The AI supply chain platform for regulated industries" data-ja="LogiLogi｜規制の多い産業を支えるAIサプライチェーン・プラットフォーム">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LogiLogi — The AI SCM Platform for regulated industries</title>
-<meta name="description" content="LogiLogi is the AI SCM platform for regulated industries. It reads safety data sheets and gives every party one neutral, explained answer on whether — and how — dangerous goods can ship. A HALNIP venture, launching March 2027.">
-<meta property="og:title" content="LogiLogi — The AI SCM Platform for regulated industries">
-<meta property="og:description" content="Safer cities, more open trade, and expert judgement available to every company.">
-<meta property="og:image" content="https://halnip.com/logilogi/og.png">
+<title>LogiLogi | The AI supply chain platform for regulated industries</title>
+<meta name="description" content="LogiLogi is a company in formation, building the AI supply chain platform for regulated industries, starting with dangerous goods between Japan and ASEAN.">
+<link rel="canonical" href="https://www.halnip.com/logilogi">
+<meta property="og:title" content="LogiLogi | The AI supply chain platform for regulated industries">
+<meta property="og:description" content="LogiLogi is a company in formation, building the AI supply chain platform for regulated industries, starting with dangerous goods between Japan and ASEAN.">
+<meta property="og:image" content="https://www.halnip.com/logilogi/og.png">
+<meta property="og:url" content="https://www.halnip.com/logilogi">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/logilogi/favicon.png">
+<script>
+// Pick the language before the page draws: link, then last choice, then the browser's own.
+{let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('logilogi-lang')}catch(e){}document.documentElement.lang=l==='ja'||l==='en'?l:/^ja/.test(navigator.language)?'ja':'en'}
+// The purpose lands in one hit once its typeface is ready. Without this script, or with reduced motion, the page is simply complete.
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const r=document.documentElement;let done=false;r.classList.add('arm');
+  window.playPurpose=()=>{done=true;r.classList.remove('hit');void r.offsetWidth;r.classList.add('arm','hit')};
+  const go=()=>{if(done)return;if(document.hidden){document.addEventListener('visibilitychange',go,{once:true});return}playPurpose()};
+  addEventListener('DOMContentLoaded',()=>{const h=document.querySelector('.stage img');
+    Promise.all([document.fonts.load('700 60px "Shippori Mincho"','まちを安全に'),document.fonts.load('500 60px Newsreader'),h&&h.decode?h.decode():0]).catch(()=>{}).then(()=>setTimeout(go,250))});
+  setTimeout(go,2200);
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script async src="https://tally.so/widgets/embed.js"></script>
-<style>
-:root{--dark:#1A3E2A;--deep:#13301F;--light:#F7F5EF;--mint:#1F9D6B;--gold:#B4945E;--tint:#E6ECE4;--ink:#1F2A23;--body:#4A5A50;--soft:#CFDCD2}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--light);color:var(--ink);font:17px/1.6 Inter,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,.brand{font-family:"Space Grotesk",Arial,sans-serif}
-h2{font-size:clamp(30px,4vw,46px);line-height:1.08;margin:0 0 20px;letter-spacing:-.01em}
-h3{font-size:22px;margin:0 0 8px}
-p{margin:0 0 12px}
-a{color:inherit}
-.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
-.band{padding:clamp(56px,8vw,112px) 0}
-.eyebrow{font:600 14px/1 Inter,Arial,sans-serif;color:var(--gold);margin:0 0 14px}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--body);max-width:760px}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-@media(max-width:860px){.grid3{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=Shippori+Mincho:wght@500;600;700&family=Space+Grotesk:wght@700&family=Inter:wght@400;500&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/logilogi/site.css">
 </head>
-<body>
-
-<style>
-.nav{position:sticky;top:0;z-index:10;background:var(--dark);border-bottom:1px solid #2C5A3F}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--light)}
-.logo svg{width:38px;height:28px}
-.logo span{font:700 26px/1 "Space Grotesk",Arial,sans-serif;letter-spacing:-.05em}
-.nav nav{display:flex;gap:24px;font-size:15px}
-.nav nav a{color:var(--soft);text-decoration:none}
-.nav nav a:hover,.nav nav a:focus-visible{color:var(--light)}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--mint);color:#fff;font-weight:600;text-decoration:none;font-size:16px;border:0;font-family:inherit;cursor:pointer;line-height:1}
-.btn:hover,.btn:focus-visible{background:#18835A}
-.btn.ghost{background:transparent;border:1.5px solid var(--soft);color:var(--light)}
-@media(max-width:760px){.nav nav{display:none}}
-</style>
-<header class="nav">
-<div class="wrap">
-<a class="logo" href="#top" aria-label="LogiLogi home"><svg viewBox="0 0 140 100" aria-hidden="true"><polygon points="8,10 40,10 76,50 40,90 8,90 44,50" fill="#F7F5EF"/><polygon points="56,10 88,10 124,50 88,90 56,90 92,50" fill="#1F9D6B"/></svg><span>logilogi</span></a>
-<nav aria-label="Sections"><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#ai-team">AI team</a><a href="#sectors">Sectors</a><a href="#founder">Founder</a></nav>
-<a class="btn" href="#contact">Contact</a>
-</div>
-</header>
-
-<style>
-.hero{background:var(--dark);color:var(--light);position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:clamp(56px,8vw,104px);padding-bottom:clamp(56px,8vw,104px)}
-.hero h1{font-size:clamp(40px,6vw,76px);line-height:1.02;margin:0 0 20px;letter-spacing:-.02em}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero .purpose{font-size:clamp(18px,1.8vw,22px);color:var(--soft);max-width:620px;margin-bottom:32px}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.hero .note{font-size:14px;color:#9FB3A6;margin-top:20px}
-.flow{position:relative;aspect-ratio:1/1;max-width:440px;justify-self:end;width:100%}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.flow{justify-self:start;max-width:360px}}
-</style>
-<section class="hero" id="top">
-<div class="wrap">
-<div>
-<p class="eyebrow">The AI SCM Platform for regulated industries</p>
-<h1>Move dangerous goods across borders <em>with one trusted answer.</em></h1>
-<p class="purpose">Safer cities, more open trade, and expert judgement available to every company.</p>
-<div class="ctas"><button type="button" class="btn" data-tally-open="VplBQj" data-tally-layout="modal" data-tally-width="640" data-tally-overlay="1">Request demo</button><a class="btn ghost" href="#how">How it works</a></div>
-<p class="note">Launching March 2027 · Japan–ASEAN first</p>
-</div>
-<svg class="flow" viewBox="0 0 400 400" role="img" aria-label="A safety data sheet flows through LogiLogi to a checked answer for every party">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1F9D6B" stop-opacity=".0"/><stop offset="1" stop-color="#1F9D6B" stop-opacity=".55"/></linearGradient></defs>
-<circle cx="200" cy="200" r="178" fill="none" stroke="#2C5A3F" stroke-width="2"/>
-<circle cx="200" cy="200" r="120" fill="none" stroke="#2C5A3F" stroke-width="2" stroke-dasharray="4 8"/>
-<!-- SDS document -->
-<g transform="translate(40 150)"><rect width="78" height="100" rx="8" fill="#F7F5EF"/><rect x="12" y="16" width="54" height="7" rx="3" fill="#B4945E"/><rect x="12" y="32" width="46" height="5" rx="2" fill="#CFDCD2"/><rect x="12" y="44" width="54" height="5" rx="2" fill="#CFDCD2"/><rect x="12" y="56" width="38" height="5" rx="2" fill="#CFDCD2"/><path d="M39 70 l14 24 h-28 z" fill="none" stroke="#B4945E" stroke-width="3" stroke-linejoin="round"/><text x="39" y="90" text-anchor="middle" font-family="Space Grotesk,Arial" font-size="12" font-weight="700" fill="#B4945E">!</text><text x="39" y="122" text-anchor="middle" font-family="Inter,Arial" font-size="13" fill="#CFDCD2">SDS</text></g>
-<rect x="124" y="196" width="72" height="8" rx="4" fill="url(#g)"/>
-<!-- engine -->
-<g transform="translate(200 200)"><circle r="54" fill="#13301F" stroke="#1F9D6B" stroke-width="3"/><g transform="translate(-30 -22) scale(.43)"><polygon points="8,10 40,10 76,50 40,90 8,90 44,50" fill="#F7F5EF"/><polygon points="56,10 88,10 124,50 88,90 56,90 92,50" fill="#1F9D6B"/></g></g>
-<!-- outputs -->
-<g font-family="Inter,Arial" font-size="13" fill="#F7F5EF">
-<line x1="250" y1="182" x2="300" y2="110" stroke="#1F9D6B" stroke-width="2"/><line x1="254" y1="200" x2="306" y2="200" stroke="#1F9D6B" stroke-width="2"/><line x1="250" y1="218" x2="300" y2="290" stroke="#1F9D6B" stroke-width="2"/>
-<g transform="translate(296 84)"><rect width="96" height="40" rx="20" fill="#F7F5EF"/><text x="48" y="25" text-anchor="middle" fill="#1A3E2A" font-weight="600">Shipper</text></g>
-<g transform="translate(306 180)"><rect width="88" height="40" rx="20" fill="#F7F5EF"/><text x="44" y="25" text-anchor="middle" fill="#1A3E2A" font-weight="600">Forwarder</text></g>
-<g transform="translate(296 276)"><rect width="96" height="40" rx="20" fill="#F7F5EF"/><text x="48" y="25" text-anchor="middle" fill="#1A3E2A" font-weight="600">Carrier</text></g>
-</g>
-<text x="200" y="392" text-anchor="middle" font-family="Inter,Arial" font-size="13" fill="#B4945E">same answer · rule shown · people decide</text>
-</svg>
-</div>
-</section>
-
-<style>
-.problem{background:var(--light)}
-.stats{margin-top:40px}
-.stat{border-top:3px solid var(--dark);padding-top:18px}
-.stat b{display:block;font:700 clamp(40px,5vw,60px)/1 "Space Grotesk",Arial,sans-serif;color:var(--dark);margin-bottom:10px}
-.stat p{color:var(--body)}
-.src{font-size:13px;color:#6B7A70;margin-top:28px}
-.insight{margin-top:20px;padding:18px 22px;border-left:4px solid var(--gold);background:#FBF7EE;color:var(--ink);max-width:860px}
-.insight b{color:var(--gold)}
-</style>
-<section class="problem band" id="problem">
-<div class="wrap">
-<p class="eyebrow">The problem</p>
-<h2>In cross-border business, people and services move freely. Goods still get stuck.</h2>
-<p class="lead">Cities run on dangerous goods — batteries, paints, solvents, cosmetics. Yet whether they can ship depends on a few specialists, and the answer changes with who judges and where. Their know-how stays in silos, and competition law keeps forwarders from pooling it.</p>
-<p class="insight"><b>The rules are public. The judgement is not — until now.</b> After the 2009 air-cargo cartel case, rival forwarders keep their know-how apart. LogiLogi turns the small, expert judgement calls that live in a few people's heads into one shared answer.</p>
-<div class="grid3 stats">
-<div class="stat"><b>+25%</b><p>lithium batteries shipped by air, in one year</p></div>
-<div class="stat"><b>80%+</b><p>of dangerous-goods incidents come from goods declared wrongly or not at all</p></div>
-<div class="stat"><b>Every</b><p>forwarder we asked about one box of essential oil gave a different answer</p></div>
-</div>
-<p class="src">Sources: IATA (27 Oct 2025; white paper, Sep 2026 — incidents in H1 2025); our own export experience (2026); Japan Fair Trade Commission (18 Mar 2009).</p>
-</div>
-</section>
-
-<style>
-.how{background:var(--tint)}
-.steps{counter-reset:s;margin-top:36px}
-.step{background:var(--light);border-radius:16px;padding:28px}
-.step .n{font:700 15px/1 "Space Grotesk",Arial,sans-serif;color:var(--mint);margin-bottom:14px}
-.step p{color:var(--body);margin:0}
-.principles{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.pill{background:var(--dark);color:var(--light);border-radius:999px;padding:10px 18px;font-size:15px}
-.pill b{color:var(--gold);font-weight:600}
-</style>
-<section class="how band" id="how">
-<div class="wrap">
-<p class="eyebrow">How it works</p>
-<h2>One neutral, explained answer — before anyone quotes or books</h2>
-<div class="grid3 steps">
-<div class="step"><p class="n">1 · Reads</p><h3>The safety data sheet</h3><p>LogiLogi reads a product's SDS and details, in any format. It flags missing or conflicting data, which goes back to the supplier to fix.</p></div>
-<div class="step"><p class="n">2 · Explains</p><h3>Whether — and how — it can ship</h3><p>Classification, packing and documents needed, with the rule behind every answer.</p></div>
-<div class="step"><p class="n">3 · Hands over</p><h3>A ready-to-check job</h3><p>Trained people at the forwarder or carrier review it and make the final call.</p></div>
-</div>
-<div class="principles">
-<span class="pill"><b>Neutral</b> — a shared layer, not a rival. Capabilities only, never prices.</span>
-<span class="pill"><b>Human in the loop</b> — AI reads and checks; people decide</span>
-<span class="pill"><b>International rules</b> — one engine, every border</span>
-<span class="pill"><b>Partners with everyone</b> — we feed cleaner jobs into IATA tools, enterprise DG software and forwarders' own systems</span>
-</div>
-</div>
-</section>
-
-<style>
-.aiteam{background:var(--light)}
-.aiteam .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin-top:40px}
-.agent{display:flex;flex-direction:column;align-items:center;text-align:center}
-.agent .frame{width:200px;height:200px;border-radius:50%;overflow:hidden;background:#E6ECE4;box-shadow:0 0 0 3px #E6ECE4;position:relative;display:block}
-.agent .frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;border-radius:50%}
-.agent .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;border-radius:50%;z-index:2;background:#000}
-.agent h3{font-size:19px;margin:18px 0 4px;color:var(--ink)}
-.agent .role{font:600 14px/1.3 Inter,Arial,sans-serif;color:var(--gold);margin:0 0 8px;letter-spacing:.02em}
-.agent .line{color:var(--body);font-size:14.5px;margin:0;max-width:220px}
-.agent .frame.has-video{cursor:pointer}
-.agent .frame.has-video::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.18);border-radius:50%;transition:opacity .2s;pointer-events:none}
-.agent .frame.playing::after{opacity:0}
-.agent .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.95);border:0;color:var(--dark);cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.25);pointer-events:none;transition:opacity .2s}
-.agent .play svg{width:22px;height:22px;margin-left:3px}
-.agent .frame.playing .play{opacity:0}
-.coming{margin-top:56px;padding-top:28px;border-top:1px solid #E6ECE4}
-.coming .label{font:600 13px/1 Inter,Arial,sans-serif;color:var(--body);letter-spacing:.08em;margin:0 0 20px}
-.coming .row{display:flex;flex-wrap:wrap;gap:24px 36px}
-.coming .mini{display:flex;align-items:center;gap:12px}
-.coming .mini .frame{width:64px;height:64px;flex:0 0 auto}
-.coming .mini h4{font:600 15px/1.2 Inter,Arial,sans-serif;margin:0;color:var(--ink)}
-.coming .mini p{margin:2px 0 0;font-size:13px;color:var(--body)}
-.disclaimer{margin-top:40px;font-size:13px;color:#6B7A70}
-@media(max-width:1024px){.aiteam .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}.agent{flex-direction:row;align-items:center;gap:20px;text-align:left}.agent .frame{width:140px;height:140px;flex:0 0 auto}.agent .line{max-width:none}}
-@media(max-width:560px){.aiteam .grid{grid-template-columns:1fr}}
-.sectors{background:var(--light)}
-.sector{border:1.5px solid #D5DED7;border-radius:16px;padding:28px;background:#FBFBF8;display:flex;flex-direction:column}
-.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--dark);border:1.5px solid var(--dark);border-radius:999px;padding:4px 12px;margin-bottom:16px;align-self:flex-start}
-.sector p{color:var(--body);margin:0}
-.sector .size{margin-top:auto;padding-top:16px;color:var(--ink);font-size:14px}
-.sector .size b{color:var(--dark);font-weight:700}
-.li-band{margin-top:24px;background:#1F2F27;color:var(--light);border-radius:16px;padding:22px 26px;display:flex;align-items:center;gap:18px}
-.li-band svg{flex:0 0 auto;width:40px;height:40px}
-.li-band p{margin:0;color:var(--soft)}
-.li-band b{color:var(--gold)}
-@media(max-width:560px){.li-band{flex-direction:column;align-items:flex-start}}
-</style>
-<section class="aiteam band" id="ai-team">
-<div class="wrap">
-<p class="eyebrow">THE AI TEAM</p>
-<h2>A professional AI team works every shipment</h2>
-<p class="lead">The specialists big forwarders keep in-house, now on every company's desk.</p>
-<div class="grid">
-  <div class="agent" data-name="sara">
-    <div class="frame"><picture><source srcset="/logilogi/team/sara.webp" type="image/webp"><img src="/logilogi/team/sara.jpg" alt="AI-generated portrait of Sara, the SDS Checker agent" width="480" height="480" loading="lazy"></picture></div>
-    <h3>Sara</h3><p class="role">SDS Checker</p>
-    <p class="line">Reads any SDS and flags gaps for the supplier to fix</p>
-  </div>
-  <div class="agent" data-name="haru">
-    <div class="frame"><picture><source srcset="/logilogi/team/haru.webp" type="image/webp"><img src="/logilogi/team/haru.jpg" alt="AI-generated portrait of Haru, the DG Specialist agent" width="480" height="480" loading="lazy"></picture></div>
-    <h3>Haru</h3><p class="role">DG Specialist</p>
-    <p class="line">Explains the rule table's classification, with sources</p>
-  </div>
-  <div class="agent" data-name="wei">
-    <div class="frame"><picture><img src="/logilogi/team/wei.jpg" alt="AI-generated portrait of Wei, the Booking Coordinator agent" width="480" height="480" loading="lazy"></picture></div>
-    <h3>Wei</h3><p class="role">Booking Coordinator</p>
-    <p class="line">Checks air, courier and sea acceptance and terms</p>
-  </div>
-  <div class="agent" data-name="priya">
-    <div class="frame"><picture><source srcset="/logilogi/team/priya.webp" type="image/webp"><img src="/logilogi/team/priya.jpg" alt="AI-generated portrait of Priya, the Documentation Officer agent" width="480" height="480" loading="lazy"></picture></div>
-    <h3>Priya</h3><p class="role">Documentation Officer</p>
-    <p class="line">Drafts the declaration, marks and a review checklist</p>
-  </div>
-  <div class="agent" data-name="aina">
-    <div class="frame"><picture><source srcset="/logilogi/team/aina.webp" type="image/webp"><img src="/logilogi/team/aina.jpg" alt="AI-generated portrait of Aina, the Customer Service agent" width="480" height="480" loading="lazy"></picture></div>
-    <h3>Aina</h3><p class="role">Customer Service</p>
-    <p class="line">Answers shippers in Japanese, English and Malay</p>
-  </div>
-</div>
-<p class="disclaimer">AI agents shown with AI-generated portraits. Every agent hands its work to a trained person. Rules classify, not AI.</p>
-</div>
-<script>
-(function(){
-  // List agents that have talking video clips available at /logilogi/team/<name>.mp4
-  var withVideo = ['sara','haru'];
-  if(!withVideo.length) return;
-  var current = null; // the frame currently playing
-  document.querySelectorAll('.agent[data-name], .mini[data-name]').forEach(function(el){
-    var name = el.dataset.name;
-    if(withVideo.indexOf(name) === -1) return;
-    var frame = el.querySelector('.frame');
-    frame.classList.add('has-video');
-    frame.dataset.name = name;
-    var btn = document.createElement('button');
-    btn.className = 'play';
-    btn.setAttribute('aria-label','Play introduction from ' + name);
-    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
-    frame.appendChild(btn);
-    frame.addEventListener('click', function(){ toggle(frame, name); });
-  });
-  function stop(frame){
-    var v = frame.querySelector('video');
-    if(v){ v.pause(); v.remove(); }
-    frame.classList.remove('playing');
-  }
-  function toggle(frame, name){
-    if(current === frame){ stop(frame); current = null; return; }
-    if(current){ stop(current); }
-    var v = document.createElement('video');
-    v.src = '/logilogi/team/' + name + '.mp4';
-    v.playsInline = true;
-    v.preload = 'metadata';
-    v.setAttribute('playsinline','');
-    frame.appendChild(v);
-    frame.classList.add('playing');
-    current = frame;
-    v.play().catch(function(){ /* user gesture already given via click; ignore */ });
-    v.addEventListener('ended', function(){ stop(frame); if(current===frame) current=null; });
-  }
-})();
-</script>
-</section>
-
-<section class="sectors band" id="sectors">
-<div class="wrap">
-<p class="eyebrow">Where we start</p>
-<h2>Start where we ship. Climb to construction.</h2>
-<p class="lead">We start with forwarder sales desks and the many small and mid-size firms they serve, on Japan–ASEAN routes.</p>
-<div class="grid3" style="margin-top:36px">
-<div class="sector"><span class="tag">1 · START HERE</span><h3>Cosmetics &amp; fragrance</h3><p>Essential oils, alcohol and aerosols, with halal demand across ASEAN.</p><p class="size">Beauty &amp; personal care: <b>US$647B</b></p></div>
-<div class="sector"><span class="tag">2 · GO UPSTREAM</span><h3>Natural ingredients &amp; oleochemicals</h3><p>Essential oils, aroma materials and palm-based chemicals from many small producers.</p><p class="size">Oleochemicals: <b>US$28B</b></p></div>
-<div class="sector"><span class="tag">3 · THE BIG MOUNTAIN</span><h3>Construction materials</h3><p>Paints, adhesives, sealants, solvents and tool batteries, with safety data needed from import to site to disposal.</p><p class="size">Construction materials: <b>US$1.5T</b></p></div>
-</div>
-<div class="li-band">
-<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="10" width="24" height="22" rx="3" fill="none" stroke="#B4945E" stroke-width="2.5"/><rect x="14" y="6" width="8" height="4" fill="#B4945E"/><path d="M14 22 l4 -6 v4 h4 l-4 6 v-4 z" fill="#B4945E"/></svg>
-<p><b>Lithium batteries (Class 9) — across every sector.</b> The fastest-growing dangerous good: +25% by air in one year.</p>
-</div>
-<p class="src">Sources: Euromonitor (beauty &amp; personal care, 2026); Mordor Intelligence (oleochemicals 2025; construction materials 2025); IATA (27 Oct 2025). Whole-industry sizes, not only the dangerous-goods share.</p>
-</div>
-</section>
-
-<style>
-.founder{background:var(--dark);color:var(--light)}
-.founder .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:48px;align-items:start}
-.founder img{width:200px;height:200px;border-radius:50%;border:4px solid var(--gold);object-fit:cover}
-.founder h2{color:var(--light)}
-.founder p{color:var(--soft);max-width:760px}
-.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.creds span{border:1.5px solid var(--gold);color:var(--gold);border-radius:999px;padding:6px 14px;font-size:14px}
-@media(max-width:760px){.founder .wrap{grid-template-columns:1fr}.founder img{width:140px;height:140px}}
-</style>
-<section class="founder band" id="founder">
-<div class="wrap">
-<img src="/logilogi/founder.png" alt="Hiroki Imano, founder and CEO of LogiLogi" width="200" height="200">
-<div>
-<p class="eyebrow">Founder</p>
-<h2>Hiroki Imano, Founder &amp; CEO</h2>
-<p>For more than ten years Hiroki has orchestrated experts in public-private infrastructure — managing large railway-station developments at Nikken Sekkei, and PPP/PFI, offshore-wind procurement and infrastructure business development at EY.</p>
-<p>Exporting Japanese essential oils to Southeast Asia through his company HALNIP, he hit the wall himself: every forwarder gave a different answer. It is the same multi-stakeholder problem he has solved for a decade, now in cross-border trade. He lives in Kuala Lumpur, Malaysia.</p>
-<div class="creds"><span>Certified Urban Renewal Planner (Japan)</span><span>PMP®</span></div>
-<p style="margin-top:20px"><b style="color:var(--gold)">Building the team:</b> we are recruiting a COO from forwarder dangerous-goods operations and a CTO who is an AI specialist.</p>
-</div>
-</div>
-</section>
-
-<style>
-.contact{background:var(--light)}
-.contact .box{background:var(--tint);border-radius:20px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
-.contact .mail{font:700 clamp(22px,2.6vw,30px)/1.2 "Space Grotesk",Arial,sans-serif;color:var(--dark)}
-@media(max-width:760px){.contact .box{grid-template-columns:1fr}}
-</style>
-<section class="contact band" id="contact">
-<div class="wrap">
-<div class="box">
-<div>
-<p class="eyebrow">Work with us</p>
-<h2>Pilot partners, manufacturers and investors — let’s talk.</h2>
-<p class="lead">We are opening pre-pilots with forwarders and exporters ahead of our March 2027 launch.</p>
-<p class="mail">info@halnip.com</p>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:12px"><button type="button" class="btn" data-tally-open="VplBQj" data-tally-layout="modal" data-tally-width="640" data-tally-overlay="1">Request demo</button><a class="btn ghost" style="border-color:var(--dark);color:var(--dark)" href="mailto:info@halnip.com?subject=LogiLogi">Email us</a></div>
-</div>
-</div>
-</section>
-
-<style>
-footer{background:var(--deep);color:#9FB3A6;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-top:28px;padding-bottom:28px}
-footer a{color:var(--soft)}
-</style>
-<footer>
-<div class="wrap">
-<span>© 2026 LogiLogi · A HALNIP venture</span>
-<span><a href="/">HALNIP Inc.</a> · <a href="mailto:info@halnip.com">info@halnip.com</a></span>
-</div>
-</footer>
-
+<body class="home">
+<header class="top"><div class="wrap">
+<a class="logo" href="/logilogi" aria-label="LogiLogi home"><svg viewBox="0 0 140 100" aria-hidden="true"><polygon points="8,10 40,10 76,50 40,90 8,90 44,50" fill="currentColor"/><polygon points="56,10 88,10 124,50 88,90 56,90 92,50" fill="#1F9D6B"/></svg><span class="word">logilogi</span></a>
+<nav aria-label="Main"><a href="/logilogi" aria-current=page><span data-l="en">Home</span><span data-l="ja" lang="ja">ホーム</span></a><a href="/logilogi/platform"><span data-l="en">Platform</span><span data-l="ja" lang="ja">サービス</span></a><a href="/logilogi/company"><span data-l="en">Company</span><span data-l="ja" lang="ja">会社情報</span></a><a href="/logilogi#contact"><span data-l="en">Contact</span><span data-l="ja" lang="ja">お問い合わせ</span></a></nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" value="en">EN</button><button type="button" value="ja" lang="ja">日本語</button></div>
+</div></header>
+<main>
+<section class="hero"><div class="stage"><picture><source media="(max-width: 700px)" srcset="/logilogi/img/hero-m.jpg"><img src="/logilogi/img/hero.jpg" alt="" width="2400" height="1263" fetchpriority="high"></picture></div><div class="shade"></div><div class="wrap">
+<h1 class="purpose"><span data-l="en"><b><i>Safer cities,</i> <i>more open trade,</i></b> <b><i>and expert judgement</i></b> <b><i>available to</i> <i>every company.</i></b></span><span data-l="ja" lang="ja"><b><i>まちを安全に。</i><i>貿易をもっと自由に。</i></b><b><i>専門家の判断を、</i><i>すべての企業へ。</i></b></span></h1>
+<div class="underline"><p><span data-l="en">The AI supply chain platform for regulated industries</span><span data-l="ja" lang="ja">規制の多い産業を支える、AIサプライチェーン・プラットフォーム</span></p><p><span data-l="en">LogiLogi is a company in formation</span><span data-l="ja" lang="ja">LogiLogiは設立準備中の会社です</span></p></div></div></section>
+<section class="band"><div class="wrap split">
+<h2><span data-l="en">Opening trade in regulated goods to every company</span><span data-l="ja" lang="ja"><span class="nb">規制品の貿易を、</span><span class="nb">すべての会社に開く。</span></span></h2>
+<div class="stack"><div class="text"><p><span data-l="en">Batteries, paints, solvents and cosmetics keep cities running. Whether they can cross a border depends on a few specialists, and the answer can change with who is asked.</span><span data-l="ja" lang="ja">電池、塗料、溶剤、化粧品。どれも都市に欠かせない物ですが、国境を越えて送れるかどうかは一部の専門家の判断にかかっていて、聞く相手によって答えが変わることもあります。</span></p>
+<p><span data-l="en">LogiLogi reads a product's safety data, shows which rule applies, and prepares the shipment for trained people to check. We start with dangerous goods moving between Japan and ASEAN.</span><span data-l="ja" lang="ja">LogiLogiは、商品の安全データを読み取り、どのルールが当てはまるかを示し、専門の担当者が確認できる状態まで準備します。まず、日本とASEANを行き来する危険物の輸送から始めます。</span></p></div>
+<p><a class="more" href="/logilogi/platform"><span data-l="en">How the platform works</span><span data-l="ja" lang="ja">サービスの仕組みを見る</span></a></p></div></div></section>
+<figure class="photo"><img src="/logilogi/img/harbour.jpg" alt="Container ships and cranes in Singapore harbour in early morning light" loading="lazy" width="2400" height="998"></figure>
+<section class="band"><div class="wrap">
+<h2 style="max-width:20em"><span data-l="en">The rules for dangerous goods are public. Knowing how to apply them is not.</span><span data-l="ja" lang="ja"><span class="nb">危険物のルールは</span><span class="nb">公開されています。</span><span class="nb">でも、使いこなせる人は</span><span class="nb">限られています。</span></span></h2>
+<dl class="facts">
+<div><dt>+25%</dt><dd><span data-l="en">Lithium batteries carried as air cargo, year on year</span><span data-l="ja" lang="ja">航空貨物で運ばれるリチウム電池の量（前年比）</span><small><span data-l="en">IATA, 27 October 2025</span><span data-l="ja" lang="ja">IATA、2025年10月27日発表</span></small></dd></div>
+<div><dt><span data-l="en">80%</span><span data-l="ja" lang="ja">約8割</span></dt><dd><span data-l="en">Roughly this share of dangerous goods incidents reported to IATA in the first half of 2025 involved undeclared or hidden goods</span><span data-l="ja" lang="ja">2025年上半期にIATAへ報告された危険物の事案のうち、申告されていない、または隠された危険物が関わっていた割合</span><small><span data-l="en">IATA, 24 September 2026</span><span data-l="ja" lang="ja">IATA、2026年9月24日発表</span></small></dd></div>
+<div><dt><span data-l="en">1 box</span><span data-l="ja" lang="ja">1箱</span></dt><dd><span data-l="en">When we asked forwarders how to ship one box of essential oil, every one gave a different answer</span><span data-l="ja" lang="ja">精油1箱の送り方をフォワーダー各社に尋ねたところ、返ってきた答えはすべて違いました</span><small><span data-l="en">Our own export experience, 2026</span><span data-l="ja" lang="ja">当社の輸出での経験、2026年</span></small></dd></div>
+</dl>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="split"><h2><span data-l="en">Industries we serve</span><span data-l="ja" lang="ja">対象とする産業</span></h2>
+<p class="text"><span data-l="en">We begin where we already ship ourselves, then follow dangerous goods into larger supply chains.</span><span data-l="ja" lang="ja">自分たちが実際に輸出している分野から始め、より大きなサプライチェーンへ広げていきます。</span></p></div>
+<ul class="trades">
+<li><img src="/logilogi/img/oil.jpg" alt="Essential oil falling from a dropper into an amber bottle" loading="lazy" width="1400" height="1084"><h3><span data-l="en">Cosmetics and fragrance</span><span data-l="ja" lang="ja">化粧品・フレグランス</span></h3><p><span data-l="en">Essential oils, perfumes and alcohol-based products</span><span data-l="ja" lang="ja">精油、香水、アルコールを含む製品</span></p></li>
+<li><img src="/logilogi/img/crane.jpg" alt="Tower crane beside a steel building frame" loading="lazy" width="1000" height="1380"><h3><span data-l="en">Construction</span><span data-l="ja" lang="ja">建設</span></h3><p><span data-l="en">Paints, adhesives, sealants, solvents and tool batteries</span><span data-l="ja" lang="ja">塗料、接着剤、シーリング材、溶剤、電動工具の電池</span></p></li>
+<li><img src="/logilogi/img/forest.jpg" alt="Forested mountains in Yoshino, Japan" loading="lazy" width="2400" height="482"><h3><span data-l="en">Natural ingredients</span><span data-l="ja" lang="ja">天然原料</span></h3><p><span data-l="en">Essential oils, aroma materials and palm-based chemicals</span><span data-l="ja" lang="ja">精油、香料原料、パーム由来の化学品</span></p></li>
+</ul>
+<div class="classes">
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Class 3 label" stroke="#12211C" stroke-width="1.6" fill="none"><rect x="17" y="17" width="66" height="66" transform="rotate(45 50 50)"/><path d="M50 24q16 16 11 28q-3 9-11 9q-8 0-11-9q-3-8 5-14q1 6 4 6q4-8 2-20z"/><path d="M39 66h22"/><text x="50" y="84" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="17" fill="#12211C" stroke="none">3</text></svg><p><span data-l="en"><b>Class 3, flammable liquids</b> One of our two starting points.</span><span data-l="ja" lang="ja"><b>クラス3（引火性液体）</b> 最初に取り組む2つの分野の一つです。</span></p></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Class 9 label" stroke="#12211C" stroke-width="1.6" fill="none"><rect x="17" y="17" width="66" height="66" transform="rotate(45 50 50)"/><path d="M50 3.5V48M41 12.5V48M59 12.5V48M32 21.5V48M68 21.5V48M23 30.5V48M77 30.5V48M5 50H95"/><text x="50" y="84" text-anchor="middle" font-family="Newsreader,Georgia,serif" font-size="17" fill="#12211C" stroke="none">9</text></svg><p><span data-l="en"><b>Class 9, lithium batteries</b> The other, and one that cuts across industries.</span><span data-l="ja" lang="ja"><b>クラス9（リチウム電池）</b> もう一つの分野で、産業をまたいで使われています。</span></p></div>
+</div></div></section>
+<section class="band"><div class="wrap split">
+<div class="stack"><h2><span data-l="en">The company</span><span data-l="ja" lang="ja">会社について</span></h2>
+<p class="text"><span data-l="en">LogiLogi was started by Hiroki Imano, who spent more than ten years in public infrastructure before exporting dangerous goods himself. It is now becoming a company of its own, with Singapore as its planned base.</span><span data-l="ja" lang="ja">LogiLogiは、公共インフラの分野で10年以上働き、その後みずから危険物を輸出してきた今野広樹が始めました。いま、シンガポールを拠点とする独立した会社になる準備を進めています。</span></p>
+<div class="btns"><a class="btn" href="/logilogi/company"><span data-l="en">Company information</span><span data-l="ja" lang="ja">会社情報</span></a></div></div>
+<dl class="outline">
+<div><dt><span data-l="en">Status</span><span data-l="ja" lang="ja">現在の状況</span></dt><dd><span data-l="en">Company in formation</span><span data-l="ja" lang="ja">設立準備中</span></dd></div>
+<div><dt><span data-l="en">Planned base</span><span data-l="ja" lang="ja">拠点（予定）</span></dt><dd><span data-l="en">Singapore</span><span data-l="ja" lang="ja">シンガポール</span></dd></div>
+<div><dt><span data-l="en">Markets</span><span data-l="ja" lang="ja">対象市場</span></dt><dd><span data-l="en">Japan and ASEAN</span><span data-l="ja" lang="ja">日本・ASEAN</span></dd></div>
+<div><dt><span data-l="en">Service launch</span><span data-l="ja" lang="ja">サービス開始</span></dt><dd><span data-l="en">Planned for spring 2027</span><span data-l="ja" lang="ja">2027年春（予定）</span></dd></div>
+</dl></div></section>
+<section class="band" id="contact"><div class="wrap split">
+<div class="stack"><h2><span data-l="en">Contact</span><span data-l="ja" lang="ja">お問い合わせ</span></h2>
+<p class="text"><span data-l="en">You are welcome to write in English or Japanese.</span><span data-l="ja" lang="ja">日本語でも英語でも、お気軽にご連絡ください。</span></p>
+<p><a class="mail" href="mailto:info@halnip.com?subject=LogiLogi">info@halnip.com</a></p>
+<div class="btns"><button type="button" class="btn " data-tally-open="VplBQj" data-tally-layout="modal" data-tally-width="640" data-tally-overlay="1"><span data-l="en">Request a demo</span><span data-l="ja" lang="ja">デモを申し込む</span></button></div></div>
+<ul class="ask">
+<li><h3><span data-l="en">Forwarders and shippers</span><span data-l="ja" lang="ja">フォワーダー・荷主の方</span></h3><p><span data-l="en">We are opening pre-pilots ahead of launch. Bring a real product and its safety data sheet.</span><span data-l="ja" lang="ja">サービス開始に向けて、試験導入にご協力いただける会社を募集しています。実際の商品と、そのSDS（安全データシート）でお試しください。</span></p></li>
+<li><h3><span data-l="en">Investors</span><span data-l="ja" lang="ja">投資家の方</span></h3><p><span data-l="en">We are glad to share our plans for the company and its Singapore base.</span><span data-l="ja" lang="ja">会社の計画と、シンガポール拠点の構想をご説明します。</span></p></li>
+<li><h3><span data-l="en">People who want to build this with us</span><span data-l="ja" lang="ja">一緒につくりたい方</span></h3><p><span data-l="en">We are looking for two leaders.</span><span data-l="ja" lang="ja">経営メンバーを2名探しています。</span> <a class="more" href="/logilogi/company#join"><span data-l="en">See the open roles</span><span data-l="ja" lang="ja">募集中の役割を見る</span></a></p></li>
+</ul></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div><a class="logo" href="/logilogi" aria-label="LogiLogi home"><svg viewBox="0 0 140 100" aria-hidden="true"><polygon points="8,10 40,10 76,50 40,90 8,90 44,50" fill="currentColor"/><polygon points="56,10 88,10 124,50 88,90 56,90 92,50" fill="#1F9D6B"/></svg><span class="word">logilogi</span></a>
+<p><span data-l="en">A company in formation. Until it is registered, HALNIP Inc. operates this site and answers every enquiry.</span><span data-l="ja" lang="ja">設立準備中の会社です。設立までの間は、ハルニップ株式会社がこのサイトを運営し、お問い合わせにお答えします。</span></p>
+<p>© 2026 HALNIP Inc.</p><p><span data-l="en">Photographs</span><span data-l="ja" lang="ja">写真</span>: Venti Views, CHUTTERSNAP, Shawn, Peter Leong, Kelly Sikkema, Ashkan Forouzani (Unsplash)</p></div>
+<ul><li><a href="/logilogi"><span data-l="en">Home</span><span data-l="ja" lang="ja">ホーム</span></a></li><li><a href="/logilogi/platform"><span data-l="en">Platform</span><span data-l="ja" lang="ja">サービス</span></a></li><li><a href="/logilogi/company"><span data-l="en">Company</span><span data-l="ja" lang="ja">会社情報</span></a></li><li><a href="/logilogi#contact"><span data-l="en">Contact</span><span data-l="ja" lang="ja">お問い合わせ</span></a></li></ul>
+<ul><li><a href="/">HALNIP Inc.</a></li><li><a href="/privacy.html"><span data-l="en">Privacy policy</span><span data-l="ja" lang="ja">プライバシーポリシー</span></a></li><li><a href="mailto:info@halnip.com?subject=LogiLogi">info@halnip.com</a></li></ul>
+</div></footer>
+<script src="/logilogi/site.js"></script>
+<script async src="https://tally.so/widgets/embed.js"></script>
 </body>
 </html>

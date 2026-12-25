@@ -1,6 +1,8 @@
 {
   "rewrites": [
-    { "source": "/logilogi", "destination": "/logilogi/index.html" }
+    { "source": "/logilogi", "destination": "/logilogi/index.html" },
+    { "source": "/logilogi/platform", "destination": "/logilogi/platform.html" },
+    { "source": "/logilogi/company", "destination": "/logilogi/company.html" }
   ],
   "headers": [
     {
