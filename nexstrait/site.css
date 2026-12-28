@@ -228,3 +228,14 @@ html[lang=ja] .quote{font-size:clamp(19px,1.75vw,25px);line-height:2;font-weight
 @media(max-width:700px){.top .wrap{padding-block:14px;gap:0 20px}.lang{margin-left:auto}.top nav{order:3;flex-basis:100%;margin:0;justify-content:space-between}.top nav a{white-space:nowrap;padding-block:10px;font-size:14px}.purpose{font-size:clamp(30px,min(8.9vw,6.6vh),60px)}html[lang=ja] .purpose{font-size:clamp(26px,min(8.8vw,6vh),56px);line-height:1.45}.stage img{object-position:50% 100%}.shade{background:linear-gradient(180deg,rgba(4,22,24,.6) 0,rgba(4,22,24,0) 24%,rgba(4,22,24,.12) 50%,rgba(4,22,24,.6) 100%)}.person{grid-template-columns:minmax(0,1fr)}.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px;margin:0 0 34px;padding:0;list-style:none;font-size:14px}.key li{display:flex;align-items:center;gap:6px}.key .pic{width:24px;height:24px}.tiers ul li{height:52px}.tiers ul span{display:none}.tiers ul .pic{width:28px;height:28px}.tiers ul,.load{gap:3px}.load{grid-template-columns:minmax(0,1fr) 44px;padding-right:6px}.hull{height:84px}.wm{height:19px;width:173.6px}.mark .wm{height:15px;width:137px}.form>div{grid-template-columns:minmax(0,1fr)}.rows li{flex-direction:column;gap:2px}.outline>div{grid-template-columns:minmax(0,1fr)}.foot .wrap>:first-child{flex-basis:100%}}
 @media(max-width:560px){.trades{grid-template-columns:minmax(0,1fr);gap:40px}.trades img{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Before and after: one wide drawing on PCs, two upright ones on phones and tablets */
+.flow{margin:clamp(36px,4vw,60px) 0 0}
+.flow svg{width:100%;height:auto;font-family:"Inter","Noto Sans JP",Arial,sans-serif}
+.flow-u{display:none}
+.flow figcaption{margin-top:28px}
+@media(max-width:1099px){.flow-w{display:none!important}
+.flow-u{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,6vw,64px)}
+.flow-u>div{display:grid;grid-template-rows:auto 1fr auto;max-width:460px}
+.flow-u p{margin:4px 0 24px;color:var(--body);font-size:16px;line-height:1.7}}
+@media(max-width:719px){.flow-u{grid-template-columns:minmax(0,1fr)}.flow-u>div+div{padding-top:44px;border-top:1px solid var(--line)}}
