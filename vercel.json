@@ -1,26 +1,92 @@
 {
-  "rewrites": [
-    { "source": "/logilogi", "destination": "/logilogi/index.html" },
-    { "source": "/logilogi/platform", "destination": "/logilogi/platform.html" },
-    { "source": "/logilogi/company", "destination": "/logilogi/company.html" }
+  "redirects": [
+    {
+      "source": "/logilogi",
+      "destination": "https://nexstrait.com/",
+      "permanent": false
+    },
+    {
+      "source": "/logilogi/index.html",
+      "destination": "https://nexstrait.com/",
+      "permanent": false
+    },
+    {
+      "source": "/logilogi/platform",
+      "destination": "https://nexstrait.com/platform",
+      "permanent": false
+    },
+    {
+      "source": "/logilogi/platform.html",
+      "destination": "https://nexstrait.com/platform",
+      "permanent": false
+    },
+    {
+      "source": "/logilogi/company",
+      "destination": "https://nexstrait.com/company",
+      "permanent": false
+    },
+    {
+      "source": "/logilogi/company.html",
+      "destination": "https://nexstrait.com/company",
+      "permanent": false
+    },
+    {
+      "source": "/logilogi/og.jpg",
+      "destination": "https://nexstrait.com/og.jpg",
+      "permanent": false
+    },
+    {
+      "source": "/logilogi/og.png",
+      "destination": "https://nexstrait.com/og.jpg",
+      "permanent": false
+    },
+    {
+      "source": "/nexstrait",
+      "destination": "https://nexstrait.com/",
+      "permanent": false
+    },
+    {
+      "source": "/nexstrait/index.html",
+      "destination": "https://nexstrait.com/",
+      "permanent": false
+    },
+    {
+      "source": "/nexstrait/platform",
+      "destination": "https://nexstrait.com/platform",
+      "permanent": false
+    },
+    {
+      "source": "/nexstrait/company",
+      "destination": "https://nexstrait.com/company",
+      "permanent": false
+    }
   ],
   "headers": [
     {
       "source": "/journal/db.js",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/journal/posts.json",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/(.*)\\.html",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
